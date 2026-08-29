@@ -1,7 +1,7 @@
 import math
 
 from layout import (acc_item, metric_card, cta_band, CHECK, BOLT, DB, ROUTE,
-                    LOCK, CAPS, INDS)
+                    LOCK, CAPS, INDS, CTA_HREF)
 
 
 def burst_circles(cx, cy, scale=1.0):
@@ -94,82 +94,113 @@ def node_engine():
 </svg>"""
 
 
+FAQ_HOME = [
+    ("How does RisingPoint&rsquo;s Enterprise Agent Builder differ from standard LLM wrappers?",
+     "Standard wrappers simply forward prompts to public APIs. RisingPoint&rsquo;s Enterprise Agent Builder provides a full production studio with visual drag-and-drop workflow canvases, Python/TypeScript code nodes, role-based guardrails, dynamic memory state management, and 45 pre-built Model Context Protocol (MCP) tool bindings. It enables agents to execute complex, multi-step actions inside enterprise software (SAP, Salesforce, Oracle, Core Banking) with total deterministic control."),
+    ("Why is RisingPoint replacing traditional BI tools like Power BI with Conversational Agentic AI?",
+     "Traditional BI tools require static dashboard maintenance, rigid data models, and manual report building. RisingPoint&rsquo;s Conversational Agentic AI allows executives, operational staff, and clients to query backend data systems using plain natural language. Agents dynamically write schema-validated SQL queries, perform calculations, synthesize trend insights, and present visual summaries instantly &mdash; turning passive reports into active execution workflows."),
+    ("How does RisingPoint enforce AI Governance and regulatory compliance?",
+     "RisingPoint integrates an Enterprise AI Governance Engine directly into its core proxy layer. It continuously monitors model performance for drift, output toxicity, and hallucination rates. It automatically redacts PII and sensitive internal data within sub-5ms latency before prompts reach any LLM. Every decision, tool execution, and prompt log is cryptographically recorded in immutable audit stores for regulatory inspection across GDPR, PDPA, PCI DSS, and local banking guidelines."),
+]
+
+
 CHECK_ITEM = lambda t: f'<span>{CHECK}{t}</span>'
 
 
 def body(p):
-    caps_cards = ""
     icons = [BOLT, DB, ROUTE, LOCK]
     icls = ["", "blue", "violet", ""]
-    for i, (slug, name, sub) in enumerate(CAPS):
-        caps_cards += f'''<a class="cap-card glass reveal" href="{p}capabilities/{slug}.html">
-<span class="icn {icls[i]}">{icons[i]}</span>
-<h3>{name}</h3>
-<p>{sub}. Engineered for production with defined ROI benchmarks and audit-ready execution.</p>
-<span class="card-link">Explore capability</span>
-</a>'''
+    modules = [
+        ("capabilities/intelligent-automation", "Enterprise Agent Builder Studio",
+         "Drag-and-drop visual workflow canvas combined with code-native Python/TypeScript development. Build, simulate, and deploy multi-turn autonomous agent networks with custom tool bindings and dynamic memory state."),
+        ("industries/fintech-insurance", "Full-Stack Fintech &amp; Payment Platform",
+         "Modular digital banking engines, AI-powered collections, real-time fraud scoring, DuitNow QR / PayNet RPP ISO 8583 gateways, and dynamic KYC/KYB onboarding."),
+        ("capabilities/bi-analytics", "Conversational Agentic AI &amp; AI Governance",
+         "Interactive chat intelligence that replaces legacy BI dashboards with natural language data querying, supported by real-time model drift detection, PII redaction, and compliance auditing."),
+        ("industries/fintech-insurance", "Insurance Sales &amp; Distribution Workflows",
+         "Autonomous end-to-end agentic pipelines handling lead intake, dynamic quote generation, policy underwriting validation, and multi-channel fulfillment."),
+    ]
+    caps_cards = ""
+    for i, (slug, name, desc) in enumerate(modules):
+        caps_cards += f'<a class="cap-card glass reveal" href="{p}{slug}.html">' \
+            f'<span class="icn {icls[i]}">{icons[i]}</span><h3>{name}</h3><p>{desc}</p>' \
+            f'<span class="card-link">Explore module</span></a>'
 
-    ind_tags = ["Energy & Utilities", "Automotive & OEM", "FMCG & Distribution", "Financial Services & Insurance", "Travel & Retail"]
+    ind_tags = ["Financial Services", "Energy &amp; Utilities", "Automotive &amp; OEM", "FMCG &amp; Distribution", "Travel &amp; Retail"]
     ind_subs = [
+        "Neo-banking engines, AI collections, sub-second fraud scoring and insurance distribution workflows.",
         "Upstream asset analytics, multilingual HSE voice reporting and fuel intake logistics.",
         "Non-disruptive AI layers bridging mainframes with dynamic demand analytics.",
         "Five managed digital workers across inventory, routing and invoicing.",
-        "Core payment middleware, automated underwriting and sub-second anti-fraud switching.",
         "Dynamic pricing elasticity, automated booking workers and hyper-personalization.",
     ]
     inds_cards = "".join(
-        f'''<a class="industry-card glass reveal" href="{p}industries/{slug}.html">
-<span class="tag">{tag}</span>
-<h3>{name}</h3>
-<p>{ind_subs[i]}</p>
-</a>'''
+        f'<a class="industry-card glass reveal" href="{p}industries/{slug}.html">'
+        f'<span class="tag">{tag}</span><h3>{name}</h3><p>{ind_subs[i]}</p></a>'
         for i, ((slug, name, _), tag) in enumerate(zip(INDS, ind_tags))
     )
 
-    mq = ["SAP", "Salesforce", "Oracle", "Azure", "Snowflake", "AWS", "Genesys", "Avaya", "Microsoft Dynamics 365", "Databricks"]
+    logos = ["Liberty Insurance", "xtralife", "COACH", "PMC", "Kurnia Insurans", "Boost",
+             "Edgepoint Infrastructure", "Axiata", "Valiram Group (Tumi &amp; Coach)",
+             "Australia Business Council (ABC)"]
+    logo_grid = "".join(f'<span class="logo-cell">{l}</span>' for l in logos)
+
+    mq = ["SAP", "Salesforce", "Oracle", "Azure", "Snowflake", "AWS", "Core Banking", "PayNet RPP", "Microsoft Dynamics 365", "Databricks"]
     marquee = '<div class="marquee-track">' + "".join(f'<span class="mq-chip">{m}</span>' for m in mq) + "</div>"
 
+    quotes = [
+        ("Luxury Retail &amp; Omnichannel",
+         "Rising Point&rsquo;s expertise has been a game-changer for our operations. Their AI Agents have empowered us to achieve unprecedented efficiency and innovation. They represent a trusted partnership &mdash; going beyond conventional vendor expectations.",
+         "Sharan Valiram", "Executive Director, Valiram Group (Tumi &amp; Victoria&rsquo;s Secret)"),
+        ("Brand Execution &amp; AI Operations",
+         "They handled our data input needs for custom AI Agents with impressive speed and accuracy, consistently delivering reliable results. We needed 24/7 support throughout our campaign, and their team went above and beyond &mdash; always quick to respond and incredibly helpful.",
+         "Hugh Koh", "Chief Vision Officer, PMC"),
+        ("Bilateral Trade &amp; Commercial Expansion",
+         "The impact of RisingPoint&rsquo;s Conversational Intelligence (Chat Assist) is profound. They&rsquo;ve transformed the way we engage with our customers and operate our business, driving growth and success. We&rsquo;re excited to continue this journey of innovation together.",
+         "Matthew Barsing", "Vice Chairman, Australia Business Council / MABC"),
+    ]
+    quote_cards = "".join(
+        f'<figure class="quote-card glass reveal"><span class="tag">{tag}</span>'
+        f'<blockquote>{q}</blockquote><cite><b>&mdash; {n}</b><span>{r}</span></cite></figure>'
+        for tag, q, n, r in quotes
+    )
+
     thesis_rows = [
-        ("Voice & Telephony", "Model Router (Multi-LLM)", "Payment Rescheduled"),
-        ("Documents & Email", "Guardrails & Redaction", "Ledger Line Corrected"),
-        ("ERP / CRM Records", "State, Memory & Policy", "Dispute Resolved"),
-        ("Tickets & Chat", "Tool & Write-Back Exec.", "Case Closed & Logged"),
+        ("Voice &amp; Telephony", "Model Router (Multi-LLM)", "Payment Rescheduled"),
+        ("Documents &amp; Email", "Guardrails &amp; PII Redaction", "Policy Issued &amp; Logged"),
+        ("ERP / CRM / Core Banking", "State, Memory &amp; Policy", "Dispute Resolved"),
+        ("Tickets &amp; Chat", "Tool &amp; Write-Back Exec.", "Case Closed &amp; Audited"),
     ]
     rows = "".join(
         f'<div class="thesis-row"><span>{a}</span><span class="mid">{b}</span><span>{c}</span></div>'
         for a, b, c in thesis_rows
     )
 
-    faqs = acc_set_home = "".join([
-        acc_item("How does RisingPoint achieve a “Live in 90 Days” deployment timeline without breaking our existing infrastructure?",
-                 "We build non-disruptive middleware and API integration layers on top of your legacy systems. By connecting directly to your existing SAP, Salesforce, Oracle, or custom databases via secure connectors, we run parallel automated workflows that go live without requiring a multi-year rip-and-replace project."),
-        acc_item("How do you handle data privacy and prevent LLMs from training on our proprietary data?",
-                 "Zero enterprise data is ever used to train public models. We deploy zero-retention API endpoints and private, dedicated model instances where your data is encrypted at rest (AES-256) and in transit (TLS 1.3). Your proprietary data, knowledge bases, and logs remain 100% your intellectual property."),
-        acc_item("How are ROI benchmarks set and verified before implementation?",
-                 "During our initial technical scoping phase, we define clear quantitative Key Performance Indicators (KPIs)—such as reducing manual processing hours, decreasing error rates, or lowering fleet logistics expenses. Contractual milestones are mapped directly to these verified operational metrics."),
-    ])
+    acc_set_home = "".join([acc_item(q, a) for q, a in FAQ_HOME])
 
     return f"""
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy reveal in-view">
-      <span class="kicker"><span class="dot"></span>Emerald Node&nbsp;·&nbsp;AI that works in Production.</span>
-      <h1 class="display">Production-Grade Enterprise AI.<br><span class="grad-text">Live in 90 Days.</span></h1>
-      <p class="lede">Full-stack AI automation, autonomous voice agents, and distributed data lakehouses configured to your exact tech stack, compliance protocols, and operational workflows — with defined ROI benchmarks.</p>
+      <span class="kicker"><span class="dot"></span>RisingPoint.io&nbsp;&middot;&nbsp;AI-Native Enterprise Engineering.</span>
+      <h1 class="display">AI-Native Engineering Built for Production.<br><span class="grad-text">Re-Invested in Enterprise Scale.</span></h1>
+      <p class="lede">Move beyond static LLM prompts and traditional BI tools. RisingPoint combines an Enterprise Agent Builder, Conversational Agentic AI, sub-2s voice intelligence, full-stack Fintech engines, and robust AI Governance &mdash; customized for global leaders across financial services, insurance, retail, and infrastructure.</p>
       <div class="btn-row">
-        <a class="btn btn-primary btn-lg" href="mailto:hello@risingpoint.io?subject=Schedule%20Technical%20Briefing">Schedule Technical Briefing</a>
-        <a class="btn btn-ghost btn-lg" href="{p}case-studies.html">View Live Case Studies</a>
+        <a class="btn btn-primary btn-lg" href="{CTA_HREF}">Request an Enterprise AI Audit</a>
+        <a class="btn btn-ghost btn-lg" href="{p}capabilities/intelligent-automation.html">Explore Agent Builder Spec</a>
       </div>
       <div class="hero-note">
-        {CHECK_ITEM("Zero data retention")}{CHECK_ITEM("Multi-cloud & sovereign VPC")}{CHECK_ITEM("ROI-benchmarked contracts")}
+        {CHECK_ITEM("Zero data retention")}{CHECK_ITEM("EU &middot; GCC &middot; APAC &middot; North America")}{CHECK_ITEM("Sovereign &amp; air-gapped deployments")}
       </div>
     </div>
     <div class="hero-visual reveal" style="--d:150ms">
       <div class="window">
-        <div class="win-chrome"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">RISINGPOINT PRODUCTION MESH — LIVE</span></div>
-        <div class="node-engine" style="position:relative">{node_engine()}
-          <span class="stat-pill" style="position:absolute;left:12px;bottom:12px;background:rgba(2,18,12,.75)">● LIVE — Multi-LLM verification active</span>
-          <span class="stat-pill b" style="position:absolute;right:12px;bottom:12px;background:rgba(2,18,12,.75)">&lt;2s round-trip latency</span>
+        <div class="win-chrome"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">RISINGPOINT PRODUCTION MESH &mdash; LIVE</span></div>
+        <div class="node-engine hero-mesh">{node_engine()}
+          <div class="hero-pills">
+            <span class="stat-pill">&#9679; LIVE &mdash; AI Governance proxy active</span>
+            <span class="stat-pill b">&lt;2s round-trip latency</span>
+          </div>
         </div>
       </div>
     </div>
@@ -179,15 +210,39 @@ def body(p):
 <section class="section-tight">
   <div class="container">
     <div class="metrics-grid">
-      {metric_card("", "First-Contact & Resolution Accuracy", "Multi-LLM verification & reconciliation loop", 'data-count="98.2" data-suffix="%"')}
-      {metric_card("", "Platform Uptime Commitment", "Multi-cloud, VPC & sovereign private deployments", 'data-count="99.9" data-suffix="%"', "80ms")}
-      {metric_card("&lt;", "Process & Voice Round-Trip Latency", "PSTN / SIP / WebRTC voice & real-time APIs", 'data-count="2" data-prefix="&lt;" data-suffix="s"', "160ms")}
-      {metric_card("40–60%", "Processing Acceleration", "Time cut within 90 days via workflow engines", "", "240ms")}
+      {metric_card("&lt;", "End-to-End Voice &amp; Conversational Latency", "PSTN / SIP / WebRTC real-time voice stack", 'data-count="2.0" data-prefix="&lt;" data-suffix="s"')}
+      {metric_card("", "Automated Workflow Execution Accuracy", "Multi-LLM verification &amp; reconciliation loop", 'data-count="98.2" data-suffix="%"', "80ms")}
+      {metric_card("", "Platform SLA Uptime Availability", "Managed cloud, sovereign &amp; air-gapped estates", 'data-count="99.9" data-suffix="%"', "160ms")}
+      {metric_card("AES-256 / TLS 1.3", "Zero-Trust Cryptographic Standard", "Sub-5ms security proxy on every request", "", "240ms")}
     </div>
   </div>
 </section>
 
+<section class="section-tight">
+  <div class="container">
+    <div class="glass answer-block reveal">
+      <span class="panel-label">Direct Answer</span>
+      <p>RisingPoint.io is an AI-native technology enterprise that engineers custom Agentic Ecosystems, sub-2s Autonomous Voice AI, full-stack Fintech platforms, and AI Governance frameworks. Built for high-scale enterprise and mid-market organizations across the EU, GCC, APAC, and North America, RisingPoint replaces static BI dashboards and legacy software with self-correcting autonomous agents secured by sub-5ms zero-trust proxies and 99.9% uptime SLAs.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container center" style="margin-bottom:1.4rem">
+    <p style="font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#6B7684">Trusted by global enterprise &amp; commercial leaders (EU, GCC, APAC &amp; North America)</p>
+  </div>
+  <div class="container"><div class="logo-grid reveal">{logo_grid}</div></div>
+</section>
+
 <section class="section">
+  <div class="container">
+    <span class="eyebrow">Client Executive Testimonials</span>
+    <h2 class="section-title reveal">What operators say after go-live.</h2>
+    <div class="cards-grid" style="margin-top:2.4rem">{quote_cards}</div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
   <div class="container">
     <div class="center">
       <span class="eyebrow" style="--d:0ms">Operating Thesis</span>
@@ -203,7 +258,7 @@ def body(p):
 
 <section class="section" style="padding-top:0">
   <div class="container">
-    <span class="eyebrow">Capabilities</span>
+    <span class="eyebrow">Strategic Product &amp; Capability Matrix</span>
     <h2 class="section-title reveal">Four production systems. One platform.</h2>
     <div class="cards-grid" style="margin-top:2.4rem">{caps_cards}</div>
   </div>
@@ -231,7 +286,7 @@ def body(p):
     <div class="acc-set" style="margin-top:2.2rem">{acc_set_home}</div>
   </div>
 </section>
-{cta_band(p)}
+{cta_band(p, "Put AI into production in 30 days.", "Talk directly with the architects who will engineer your deployment. Defined ROI benchmarks. 99.9% uptime SLA. Live in 30 days.")}
 """
 
 

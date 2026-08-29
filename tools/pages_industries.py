@@ -1,4 +1,4 @@
-from layout import cta_band, crumb
+from layout import cta_band, crumb, metric_card
 from layout import BOLT, BRAIN, CHAT, MIC, DB, LOCK, ROUTE, CHECK
 
 
@@ -10,13 +10,13 @@ def _head(section, current, kicker, title_html, lede):
     <span class="kicker reveal in-view"><span class="dot"></span>{kicker}</span>
     <h1 class="display" style="margin-top:1.3rem;font-size:clamp(2.3rem,4.4vw,3.6rem)">{title_html}</h1>
     <p class="lede">{lede}</p>
-    <div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20Technical%20Briefing">Schedule Technical Briefing</a></div>
+    <div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>
   </div>
 </section>
 """
 
 
-CTA_BTN = '<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20Technical%20Briefing">Schedule Technical Briefing</a></div>'
+CTA_BTN = '<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
 
 
 def energy_body(p):
@@ -33,7 +33,7 @@ def energy_body(p):
     )
     return _head(
         "Industries", "Energy &amp; Utilities",
-        "Emerald Node · AI that works in Production.",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
         "Production AI for global energy networks.",
         "From upstream asset analytics to multilingual HSE voice incident reporting and fuel intake logistics — engineered for the field conditions and regulators of global energy operations.",
     ) + f"""
@@ -114,7 +114,7 @@ def auto_body(p):
 
     return _head(
         "Industries", "Automotive &amp; OEM",
-        "Emerald Node · AI that works in Production.",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
         "Enterprise AI platforms for automotive OEMs.",
         "Modernize OEM operations and dealer networks with non-disruptive AI layers that bridge mainframes with dynamic demand analytics.",
     ) + f"""
@@ -180,7 +180,7 @@ def fmcg_body(p):
 
     return _head(
         "Industries", "FMCG, Retail &amp; Distribution",
-        "Emerald Node · AI that works in Production.",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
         "Five managed digital workers. One distribution engine.",
         "Eliminate overstock liabilities and automate distribution. RisingPoint deploys five managed digital workers across FMCG inventory, routing, and invoicing.",
     ) + f"""
@@ -231,71 +231,153 @@ def fintech_body(p):
     ]
     blips_html = "".join(f'<span class="blip" {attrs}></span>' for attrs, delay in blips)
     red = '<span class="blip red" style="left:63%;top:26%;animation-delay:.4s"></span>'
-    callout = '<span class="fraud-callout" style="right:8%;top:14%">⚠ FRAUD ISOLATED · 212ms</span>'
+    callout = '<span class="fraud-callout" style="right:8%;top:14%">&#9888; FRAUD ISOLATED &middot; 212ms</span>'
+
+    pillars = [
+        (CHAT, "", "AI Digital Assistant (LLM/NLP)",
+         "Production-grade conversational AI embedded directly into mobile banking interfaces. Handles natural language financial queries, transaction execution, spending analysis, and contextual help across 60+ languages.",
+         '<span class="stat-pill">60+ languages</span><span class="stat-pill v">&lt;2s round-trip</span>'),
+        (BOLT, "violet", "Fraud &amp; Risk AI",
+         "Real-time machine learning models for behavioral anomaly detection, geo-location fraud flags, and multi-dimensional risk scoring operating at sub-second inference speed.",
+         '<span class="stat-pill">Sub-second inference</span>'),
+        (LOCK, "blue", "Dynamic Modular KYC / KYB Onboarding",
+         "Branchless, paperless registration with biometric liveness detection, dynamic identity verification, and tiered transaction limits.",
+         '<span class="stat-pill b">Biometric liveness</span>'),
+        (BRAIN, "", "Personalised Financial Insights &amp; Wellness",
+         "Natural language spending categorization, daily and weekly summaries, budget forecasting, and AI financial coaching.",
+         ''),
+    ]
+    pillar_cards = "".join(
+        f'<article class="cap-card glass reveal" style="--d:{i*90}ms"><span class="icn {cls}">{ic}</span>'
+        f'<h3>{t}</h3><p>{d}</p>' + (f'<div class="stat-line">{pills}</div>' if pills else '') + '</article>'
+        for i, (ic, cls, t, d, pills) in enumerate(pillars)
+    )
+
+    collections = [
+        ("Behavioral Decisioning &amp; DPD Segmentation", "Real-time scoring based on Days Past Due (DPD), past payment behavior, and customer risk profiles."),
+        ("Multi-Channel Automated Outreach", "Coordinated voice, SMS, WhatsApp, and email agent communication tuned for optimal engagement times."),
+        ("Promise-to-Pay (PTP) Tracking", "Real-time logging of customer payment commitments with automated reminder triggering and settlement links."),
+        ("Integrated Payment Triggering", "Direct link to payment gateways allowing instant balance resolution during chat or call sessions."),
+    ]
+    coll_html = "".join(
+        f'<div class="feature-item"><span class="fi-ic">{CHECK}</span><div><h3>{t}</h3><p>{d}</p></div></div>'
+        for t, d in collections
+    )
+
+    payments = [
+        ("DuitNow QR &amp; PayNet RPP Certification", "ISO 8583 and API handling, static and dynamic QR generation, real-time merchant notification, and PayNet standard certification."),
+        ("Settlement Engine", "Multi-scheme aggregation, merchant hierarchy management, split settlement routing, dynamic fee deduction, and automated reconciliation payout instructions."),
+        ("Virtual Cards &amp; Multi-Currency Accounts", "Instant virtual card issuance, multi-currency wallets, and biometric authorization modules."),
+    ]
+    pay_html = "".join(
+        f'<div class="feature-item"><span class="fi-ic">{CHECK}</span><div><h3>{t}</h3><p>{d}</p></div></div>'
+        for t, d in payments
+    )
+
+    insurance = [
+        ("Dynamic Intake &amp; Lead Qualification Agent", "Conversational voice and chat agents qualify inbound leads, collect risk profiles, and pre-fill policy documentation."),
+        ("Multi-Carrier &amp; Multi-Product Quote Engine", "Calculates risk-adjusted premiums, applies regional tariffs, and presents tailored coverage tiers in real time."),
+        ("Automated Underwriting &amp; Verification Workflow", "Cross-references customer inputs with registry databases, medical coding rules, and financial records to accelerate policy approval."),
+        ("Omnichannel Distribution &amp; Renewal Engine", "Automates policy issuance, payment collection, mid-term adjustments, and automated renewal reminders across SMS, WhatsApp, and email."),
+    ]
+    ins_html = "".join(
+        f'<div class="feature-item"><span class="fi-ic">{CHECK}</span><div><h3>{t}</h3><p>{d}</p></div></div>'
+        for t, d in insurance
+    )
+
+    cdp = [
+        ("Unified CDP &amp; Campaign Intelligence", "Predictive segmentation for high-frequency, dormant, and churn-risk accounts with channel-optimized messaging push."),
+        ("Enterprise MLOps Infrastructure", "Cloud-native model lifecycle management, drift detection, explainable AI scoring, and fairness monitoring across models."),
+    ]
+    cdp_html = "".join(
+        f'<article class="cap-card glass reveal"><span class="icn blue">{DB}</span><h3>{t}</h3><p>{d}</p></article>'
+        for t, d in cdp
+    )
 
     return _head(
-        "Industries", "Financial Services &amp; Insurance",
-        "Emerald Node · AI that works in Production.",
-        "High-performance fintech middleware &amp; financial AI.",
-        "Production-grade core payment middleware, automated underwriting, empathetic AI collections bots, and sub-second anti-fraud transaction switching — deployed under FDCPA / TCPA / Reg F constraints from day one.",
+        "Industries", "Fintech, Banking &amp; Insurance",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
+        "AI-First Digital Banking &amp;<br>Financial Platform Architecture.",
+        "End-to-end architecture, development, integration, and long-term support &mdash; from blueprint to production go-live across the EU, GCC, APAC, and North America. Neo-banking engines, AI collections, real-time fraud scoring, DuitNow QR settlement, and full insurance distribution workflows.",
     ) + f"""
 <section class="section">
   <div class="container">
-    <span class="eyebrow">Core Financial Modules</span>
-    <h2 class="section-title reveal">Banking-grade automation, model-agnostic at the core.</h2>
-    <div class="cards-grid" style="margin-top:2.4rem">
-      <article class="cap-card glass reveal">
-        <span class="icn">{CHAT}</span>
-        <h3>Autonomous Revenue &amp; Debt Recovery Engine</h3>
-        <p>An empathetic conversational voice asset linked to CRMs and white-labeled portals, engineered on a model-agnostic layer (GPT-4o / Claude 3.5 Sonnet).</p>
-        <div class="stat-line">
-          <span class="stat-pill">+80% touchless recovery</span>
-          <span class="stat-pill v">+40% PTP efficiency</span>
-          <span class="stat-pill b">100% FDCPA / TCPA / Reg F</span>
+    <span class="eyebrow">Full-Stack Digital Banking &amp; Neo-Banking Architecture</span>
+    <h2 class="section-title reveal">Four pillars of the banking platform.</h2>
+    <div class="cards-grid" style="margin-top:2.4rem">{pillar_cards}</div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <span class="eyebrow">AI Collections &amp; Automated Debt Recovery Engine</span>
+    <h2 class="section-title reveal">Intelligent debt recovery, behavioral decisioning &amp; automated outreach.</h2>
+    <p class="lede reveal">Move from manual phone calls to self-correcting collections workflows that scale without increasing headcount.</p>
+    <div class="split-2" style="margin-top:2.4rem;align-items:start">
+      <div class="panel glass reveal">
+        <span class="panel-label">Key Capabilities</span>
+        <div class="feature-list">{coll_html}</div>
+      </div>
+      <div class="panel glass good reveal" style="--d:120ms">
+        <span class="panel-label">Quantified Operational Impact</span>
+        <div class="metrics-grid" style="grid-template-columns:1fr;gap:1rem">
+          {metric_card("40&ndash;50%", "Increase in Loan Recovery Rates", "Behavioral decisioning across DPD bands")}
+          {metric_card("", "Reduction in Manual Collection Labour Costs", "Automated multi-channel outreach", 'data-count="40" data-suffix="%"', "80ms")}
+          {metric_card("3x", "Higher Customer Engagement &amp; PTP Capture", "Optimal-time outreach &amp; settlement links", "", "160ms")}
         </div>
-      </article>
-      <article class="cap-card glass reveal" style="--d:90ms">
-        <span class="icn blue">{BRAIN}</span>
-        <h3>Automated Underwriting &amp; Policy Servicing</h3>
-        <p>Aggregates credit profiling, risk parameters, and asset documents for rapid evaluation in banking and insurtech portfolios.</p>
-      </article>
-      <article class="cap-card glass reveal" style="--d:180ms">
-        <span class="icn violet">{BOLT}</span>
-        <h3>Anti-Fraud Transaction Switch</h3>
-        <p>A sub-second screening layer cross-referencing processing anomalies and velocity patterns before settlement is committed.</p>
-        <div class="stat-line"><span class="stat-pill">&lt;1s screening latency</span></div>
-      </article>
-      <article class="cap-card glass reveal" style="--d:270ms">
-        <span class="icn">{LOCK}</span>
-        <h3>Conversational Claims Processing</h3>
-        <p>A secure, policy-aware intake interface guiding clients through claims data collection and verification — end to end.</p>
-      </article>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="section" style="padding-top:0">
   <div class="container">
-    <div class="two-col">
-      <div class="window reveal" style="max-width:420px;margin-inline:auto;width:100%">
-        <div class="win-chrome"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">TRANSACTION RADAR — LEDGER STREAM</span></div>
-        <div style="padding:1.2rem"><div class="radar"><span class="sweep"></span>{blips_html}{red}{callout}</div></div>
+    <span class="eyebrow">Payment Infrastructure &amp; Settlement Engine</span>
+    <h2 class="section-title reveal">DuitNow QR / PayNet RPP gateway &amp; multi-scheme settlement.</h2>
+    <div class="two-col" style="margin-top:2.4rem">
+      <div class="panel glass reveal">
+        <span class="panel-label">Capabilities Breakdown</span>
+        <div class="feature-list">{pay_html}</div>
       </div>
-      <div class="reveal" style="--d:120ms">
-        <span class="eyebrow">Live Ledger Monitoring</span>
-        <h2 class="section-sub">Fraud never waits. Neither does the switch.</h2>
-        <p class="lede">High-frequency transaction radar monitors live ledger streams around the clock, flashing sub-second anti-fraud isolation callouts the moment velocity patterns break profile.</p>
-        <ul class="agent-log glass" style="margin-top:1.4rem;padding:1rem 1.2rem;border-radius:14px">
-          <li><span class="t">18:22:04</span>txn stream · 41,208 TPS nominal</li>
-          <li><span class="t">18:22:05</span>velocity anomaly · card •4417 → <span class="warn">quarantined in 212ms</span></li>
-          <li><span class="t">18:22:05</span>dual-model consensus · fraud probability 0.97 · <span class="ok">settlement blocked</span></li>
-          <li><span class="t">18:22:06</span>case auto-filed · evidence bundle hashed</li>
+      <div class="window reveal" style="--d:120ms">
+        <div class="win-chrome"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">TRANSACTION RADAR &mdash; LEDGER STREAM</span></div>
+        <div style="padding:1.2rem"><div class="radar"><span class="sweep"></span>{blips_html}{red}{callout}</div></div>
+        <ul class="agent-log" style="padding:0 1.2rem 1.2rem">
+          <li><span class="t">18:22:04</span>txn stream &middot; 41,208 TPS nominal</li>
+          <li><span class="t">18:22:05</span>velocity anomaly &middot; card &bull;4417 &rarr; <span class="warn">quarantined in 212ms</span></li>
+          <li><span class="t">18:22:05</span>dual-model consensus &middot; fraud probability 0.97 &middot; <span class="ok">settlement blocked</span></li>
+          <li><span class="t">18:22:06</span>case auto-filed &middot; evidence bundle hashed</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
-{cta_band(p, "Middleware that moves at market speed.", "Core payment rails, collections and claims — rebuilt on a model-agnostic, compliance-first runtime.")}
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <span class="eyebrow">Insurance Sales, Distribution &amp; Policy Workflows</span>
+    <h2 class="section-title reveal">End-to-end agentic automation for insurance sales &amp; distribution.</h2>
+    <p class="lede reveal">Orchestrating complex policy origination, cross-selling, and underwriting validation &mdash; from first enquiry to renewal.</p>
+    <div class="panel glass reveal" style="margin-top:2.4rem;border-color:rgba(0,230,153,.28)">
+      <span class="panel-label">Core Modules</span>
+      <div class="feature-list">{ins_html}</div>
+    </div>
+    <div class="stat-line" style="margin-top:1.6rem">
+      <span class="stat-pill">Issuance 5 days &rarr; 3 minutes</span>
+      <span class="stat-pill b">100% regulatory audit score</span>
+      <span class="stat-pill v">+34% agent network productivity</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <span class="eyebrow">Customer Engagement &amp; MLOps Infrastructure</span>
+    <h2 class="section-title reveal">Unified CDP, campaign intelligence &amp; MLOps.</h2>
+    <div class="cards-grid" style="margin-top:2.4rem">{cdp_html}</div>
+  </div>
+</section>
+{cta_band(p, "Banking infrastructure that moves at market speed.", "Neo-banking engines, AI collections, PayNet-certified settlement and insurance distribution &mdash; engineered on a compliance-first runtime.")}
 """
 
 
@@ -331,7 +413,7 @@ def travel_body(p):
 
     return _head(
         "Industries", "Travel &amp; Retail",
-        "Emerald Node · AI that works in Production.",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
         "Travel AI engines &amp; omni-channel retail platforms.",
         "High-throughput AI for travel networks and retail brands — dynamic pricing elasticity, automated booking workers, and hyper-personalization running against live demand signals.",
     ) + f"""

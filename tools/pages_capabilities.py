@@ -18,10 +18,10 @@ def _page_head(section, current, kicker, title_html, lede, p, extra=""):
 
 def auto_body(p):
     pillars = [
-        (DB, "", "Living Knowledge Base Systems", "Converts unstructured PDFs, deep technical logs, and SOP vaults into secure vector indexes for sub-second accurate queries."),
-        (CHAT, "", "Autonomous Enterprise Helpdesks", "Operates a continuous, multi-channel L1/L2 operational resolution layer requiring zero ticketing overhead."),
-        (MIC, "", "Voice-Activated Operational Interfaces", "Enterprise Voice AI: field teams interact directly with backend infrastructure through multilingual, voice-driven interfaces optimized for sub-2-second latency transaction routing (PSTN, SIP, WebRTC with native barge-in)."),
-        (ROUTE, "", "OmniAI CRM Middleware Engine", "An autonomous layer engineered by RisingPoint that synchronizes operational tasks with CRM pipelines — automated customer-sentiment analyzer, instant ticketing routing, and automated summary generators."),
+        (ROUTE, "", "Dual Canvas Engine", "Seamlessly toggle between visual workflow diagrams and custom code nodes in Python or TypeScript &mdash; the same agent, two authoring surfaces."),
+        (DB, "blue", "Tool Binding &amp; MCP Studio", "Connect agents securely to internal databases, REST endpoints, microservices, and 45 pre-built Model Context Protocol actions."),
+        (BRAIN, "violet", "Multi-Agent Orchestration", "Delegate tasks across specialized sub-agents &mdash; verification, pricing, underwriting and compliance &mdash; each with its own tools, memory and guardrails."),
+        (CHECK, "", "Regression &amp; Simulation Workbench", "Test prompt versions, step through execution logs, evaluate token economics, and verify guardrails prior to deployment."),
     ]
     pillar_cards = "".join(
         f'''<article class="cap-card glass reveal">
@@ -33,31 +33,34 @@ def auto_body(p):
         for (ic, cls, t, d), pills in zip(
             pillars,
             [
-                '<span class="stat-pill">Vector indexes · sub-second queries</span>',
-                '<span class="stat-pill">L1/L2 · zero overhead</span>',
-                '<span class="stat-pill">&lt;2s routing latency</span><span class="stat-pill v">PSTN · SIP · WebRTC</span>',
-                '<span class="stat-pill b">Salesforce-native sync</span>',
+                '<span class="stat-pill">Visual canvas + code nodes</span>',
+                '<span class="stat-pill b">45 MCP actions</span><span class="stat-pill">SAP · Salesforce · Oracle · Core Banking</span>',
+                '<span class="stat-pill v">Sub-agent delegation</span>',
+                '<span class="stat-pill">Token economics · guardrail verification</span>',
             ],
         )
     )
 
     faq = acc_item(
-        "Can voice-activated interfaces handle noisy operational environments or regional accents?",
-        "Yes. Our voice systems use localized noise-cancellation filtering combined with fine-tuned domain-specific acoustic models trained on industry terminology and regional dialects to maintain over 95% intent recognition accuracy in field conditions."
+        "How is the Agent Builder different from a standard LLM wrapper?",
+        "Standard wrappers simply forward prompts to public APIs. The Enterprise Agent Builder is a full production studio: visual drag-and-drop workflow canvases, Python/TypeScript code nodes, role-based guardrails, dynamic memory state management, and 45 pre-built Model Context Protocol (MCP) tool bindings. Agents execute complex, multi-step actions inside SAP, Salesforce, Oracle and Core Banking with deterministic control."
+    ) + acc_item(
+        "Can voice-activated agents handle noisy operational environments or regional accents?",
+        "Yes. Our voice systems use localized noise-cancellation filtering combined with fine-tuned domain-specific acoustic models trained on industry terminology and regional dialects to maintain over 95% intent recognition accuracy in field conditions, inside a sub-2s end-to-end latency budget."
     )
 
     return _page_head(
-        "Capabilities", "Intelligent Automation",
-        "Emerald Node · AI that works in Production.",
-        "Systems Automation &amp;<br>Process Intelligence.",
-        "Eliminate fragmented manual workflows. We translate static Standard Operating Procedures (SOPs), documentation matrices, and unorganized technical logs into a live, deterministic AI execution layer designed to run 24/7 with zero manual data-entry errors.",
+        "Capabilities", "Enterprise Agent Builder",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
+        "The Enterprise AI Agent Builder:<br>Visual Drag-and-Drop to Production API.",
+        "Empowers systems architects, engineers, and analysts to build, simulate, and orchestrate autonomous multi-agent networks in minutes &mdash; then ship them to a production API with guardrails, memory state and 45 pre-built MCP tool bindings intact.",
         p,
-        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20Technical%20Briefing">Schedule Technical Briefing</a></div>'
+        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
     ) + f"""
 <section class="section" style="padding-top:var(--sect-pad)">
   <div class="container">
-    <span class="eyebrow">Capability Pillars</span>
-    <h2 class="section-title reveal">From static SOP vaults to a living execution layer.</h2>
+    <span class="eyebrow">Core Features</span>
+    <h2 class="section-title reveal">Build it visually. Ship it as an API.</h2>
     <div class="cards-grid" style="margin-top:2.4rem">{pillar_cards}</div>
   </div>
 </section>
@@ -145,7 +148,7 @@ def auto_body(p):
     <div class="acc-set">{faq}</div>
   </div>
 </section>
-{cta_band(p, "Retire the manual bottleneck.", "See your own SOPs running as a deterministic execution layer. Defined KPIs. Zero data-entry errors.")}
+{cta_band(p, "Build your first agent network in 30 days.", "Bring one workflow. We will return a simulated, guardrailed, production-deployed agent network with defined ROI benchmarks.")}
 """
 
 
@@ -181,17 +184,18 @@ def bi_body(p):
     )
 
     return _page_head(
-        "Capabilities", "BI &amp; Analytics",
-        "Emerald Node · AI that works in Production.",
-        "Distributed Enterprise Intelligence &amp; Analytics.",
-        "Establish a reliable, single source of truth across all global operational branches. We engineer high-performance Cloud Data Lakehouse infrastructures that unify legacy databases and streaming transactions into interactive, real-time KPI and revenue command modules.",
+        "Capabilities", "Conversational Agentic AI",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
+        "Sub-2s Voice &amp; Conversational Data Intelligence.<br>Replacing Legacy BI.",
+        "Eliminates static Power BI dashboards by allowing leadership, staff, and customers to query live databases, synthesize operational insights, and execute actions via natural language conversational interfaces &mdash; across chat and PSTN/SIP telephone networks.",
         p,
-        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20Technical%20Briefing">Schedule Technical Briefing</a></div>'
+        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
     ) + f"""
 <section class="section">
   <div class="container">
-    <span class="eyebrow">Data Lakehouse Pipeline</span>
-    <h2 class="section-title reveal">Bronze → Silver → Gold.</h2>
+    <span class="eyebrow">Governed Data Foundation</span>
+    <h2 class="section-title reveal">Bronze → Silver → Gold. Then ask it a question.</h2>
+    <p class="lede reveal">Conversational agents only answer as well as the data beneath them. Every deployment lands a governed lakehouse first, so natural-language queries resolve against validated, masked, schema-conforming records.</p>
     {flow}{table}
   </div>
 </section>
@@ -225,18 +229,19 @@ def bi_body(p):
       <div class="cap-card glass reveal">
         <span class="icn">{CHAT}</span>
         <h3>Feature Focus — Conversational Data Assistant</h3>
-        <p>Allows natural-language SQL queries directly over Gold Layer storage, providing instant visual charts with role-based data masking enforced at query time.</p>
+        <p>Allows natural-language SQL queries directly over Gold Layer storage, providing instant visual charts with role-based data masking enforced at query time — then executes the follow-up action rather than stopping at the chart.</p>
+        <div class="stat-line"><span class="stat-pill">&lt;2s round-trip</span><span class="stat-pill v">PSTN · SIP · WebRTC</span></div>
       </div>
       <div class="cap-card glass reveal" style="--d:120ms">
         <span class="icn blue">{DB}</span>
-        <h3>Your stack, unified — not replaced.</h3>
-        <p>Lakehouse outputs stream straight into Power BI / Fabric, Tableau, and Snowflake endpoints while legacy ERPs keep writing history untouched.</p>
+        <h3>Autonomous Voice Intelligence.</h3>
+        <p>The same agent answers over PSTN/SIP telephone networks with native barge-in and 60+ language coverage. Lakehouse outputs still stream into Power BI / Fabric, Tableau and Snowflake while legacy ERPs keep writing history untouched.</p>
         <div class="stat-line"><span class="stat-pill b">Power BI / Fabric</span><span class="stat-pill">Tableau</span><span class="stat-pill v">Snowflake</span></div>
       </div>
     </div>
   </div>
 </section>
-{cta_band(p, "One source of truth. Every branch.", "Engineer a lakehouse your executives query in plain English — with governance built into every layer.")}
+{cta_band(p, "Retire the dashboard estate.", "Give executives, staff and customers a conversational interface to live operational data &mdash; sub-2s across chat and voice, with role-based masking enforced at query time.")}
 """
 
 
@@ -260,11 +265,11 @@ def scm_body(p):
 
     return _page_head(
         "Capabilities", "Supply Chain AI",
-        "Emerald Node · AI that works in Production.",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
         "Two-Layer Autonomous Supply Chain &amp; Procurement Architecture.",
         "Move from reactive tracking to self-executing supply chains. Our SCM orchestration engines combine predictive statistical analysis with autonomous agent task execution and multi-model ledger validation.",
         p,
-        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20Technical%20Briefing">Schedule Technical Briefing</a></div>'
+        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
     ) + f"""
 <section class="section">
   <div class="container">
@@ -323,10 +328,10 @@ def scm_body(p):
 
 def gov_body(p):
     pillars = [
-        (BRAIN, "", "Multi-LLM Orchestration Layer", "A proprietary layer that decouples enterprise business logic from public API variance, absorbing new flagship models without breaking compliance or forcing code rewrites."),
-        (SHIELD_SVG, "", "Explainable Automations & Audit Logs", "Human-readable reasoning attached to every action and written to an immutable ledger — inputs, model version, and business logic preserved forever."),
-        (LOCK, "violet", "Cryptographic Protocol Armor", "AES-256 encryption at rest and TLS 1.3 in-transit pipelines seal database payloads and API handshakes end-to-end."),
-        (CHECK, "blue", "Regulatory Alignment Framework", "Native mapping to GDPR, PDPA, HIPAA, Swiss FADP, SOC 2, QCMA, NDMO, and SAMA frameworks — evidence generated continuously, not assembled annually."),
+        (BRAIN, "", "Real-Time Model Drift &amp; Bias Monitoring", "Tracks model drift, output entropy, and response accuracy across multi-LLM deployments, auto-routing calls to fallback models when performance thresholds dip."),
+        (LOCK, "violet", "Automated PII Masking &amp; Redaction", "Intercepts inputs and outputs at the sub-5ms security proxy level to strip sensitive personal data, payment information, and confidential enterprise IP."),
+        (CHECK, "blue", "Regulatory Compliance Framework", "Native compliance controls aligned with GDPR, PDPA, PCI DSS, SOC2, and financial and insurance regulator guidelines across the EU, GCC, APAC and US."),
+        (SHIELD_SVG, "", "Immutable Audit Trail", "Logs every prompt, agent reasoning path, tool invocation, and decision output in append-only cryptographic databases for regulatory reporting."),
     ]
     pillar_cards = "".join(
         f'''<article class="cap-card glass reveal"><span class="icn {cls}">{ic}</span><h3>{t}</h3><p>{d}</p></article>'''
@@ -366,22 +371,22 @@ def gov_body(p):
     )
 
     return _page_head(
-        "Capabilities", "AI Governance",
-        "Emerald Node · AI that works in Production.",
-        "Audit-Ready Enterprise AI Governance &amp; Safety.",
-        "Governance is integrated directly into our core code. Every decision, automated data manipulation, and autonomous agent routing writes a permanent, human-readable justification log.",
+        "Capabilities", "AI Governance Engine",
+        "RisingPoint.io · AI-Native Enterprise Engineering.",
+        "Continuous AI Model Monitoring,<br>Guardrails &amp; Auditability.",
+        "Enterprise-wide control, safety, and regulatory compliance for production LLMs and autonomous agents. Every decision, automated data manipulation, and agent routing writes a permanent, human-readable justification log.",
         p,
-        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20Technical%20Briefing">Schedule Technical Briefing</a></div>'
+        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
     ) + f"""
 <section class="section">
   <div class="container">
-    <span class="eyebrow">Pillars of Governance &amp; System Safety</span>
+    <span class="eyebrow">Core Capabilities</span>
     <h2 class="section-title reveal">Compliance you can replay, not reconstruct.</h2>
     <div class="cards-grid" style="margin-top:2.4rem">{pillar_cards}</div>
     <div class="stat-line" style="margin-top:1.6rem">
       <span class="stat-pill v">GDPR</span><span class="stat-pill v">PDPA</span><span class="stat-pill v">HIPAA</span>
-      <span class="stat-pill v">Swiss FADP</span><span class="stat-pill b">SOC 2</span><span class="stat-pill b">QCMA</span>
-      <span class="stat-pill b">NDMO</span><span class="stat-pill b">SAMA</span>
+      <span class="stat-pill b">PCI DSS</span><span class="stat-pill b">SOC2</span><span class="stat-pill b">Swiss FADP</span>
+      <span class="stat-pill">QCMA</span><span class="stat-pill">NDMO</span><span class="stat-pill">SAMA</span>
     </div>
   </div>
 </section>
@@ -412,5 +417,5 @@ def gov_body(p):
     <div><dt>Tamper-Proof Verification Hash · JWT / AES-256</dt><dd class="hash" id="d-hash">—</dd></div>
   </dl>
 </aside>
-{cta_band(p, "Governance isn't a report. It's the runtime.", "Deploy agents whose every action is logged, scored and replayable for any regulator — by design.")}
+{cta_band(p, "Governance is the runtime, not a report.", "Deploy agents whose every action is redacted, drift-scored, logged and replayable for any regulator &mdash; by design.")}
 """

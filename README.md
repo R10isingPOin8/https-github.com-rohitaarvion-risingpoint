@@ -24,9 +24,11 @@ npx serve .
 
 ```
 index.html                  Home
-case-studies.html           Case Studies & testimonials
+security.html               Zero-Trust Security & AI Governance
+knowledge-hub.html          Whitepapers + top-6 enterprise FAQs
+case-studies.html           7 case studies, testimonials, client roster
 team.html                   Leadership & advisory board
-careers.html                5-phase delivery model + open tracks
+careers.html                30-day, 5-phase delivery model + open tracks
 faq.html                    Filterable FAQ hub
 capabilities/               4 capability pages
 industries/                 5 industry verticals
@@ -49,3 +51,7 @@ python3 tools/build.py
 - Per-page SEO: unique meta titles/descriptions/keywords, canonical URLs, and JSON-LD structured data (Organization, SoftwareApplication, FAQPage).
 - Brand palette: Deep Forest Obsidian (#02120C → #0B0F19), Production Emerald (#00E699 / #10B981), Cyber Violet (#8B5CF6), Electric Blue (#2563EB).
 - CTA buttons currently link to `mailto:hello@risingpoint.io` — swap for a form endpoint when available.
+- Copy is sourced from "RisingPoint Final Content 280826.docx". Two pages in that document have no
+  standalone file here: `/fintech-solutions-1` lives at `industries/fintech-insurance.html`, and
+  `/engagement` (the 30-day model) lives at `careers.html`. Add server-side redirects if the
+  document's URLs need to resolve.
