@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Governance Engine, Model Drift Control & PII Redaction | RisingPoint.io</title>
+<meta name="description" content="Continuous model drift and bias monitoring, sub-5ms automated PII masking, GDPR/PDPA/PCI DSS/SOC2 compliance controls, and immutable cryptographic audit trails.">
+<meta name="keywords" content="AI Governance Engine, Model Drift Detection, PII Redaction, Immutable Audit Trail, Explainable AI Governance">
+<link rel="canonical" href="https://risingpoint.io/capabilities/ai-governance">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RisingPoint.io">
+<meta property="og:title" content="AI Governance Engine, Model Drift Control & PII Redaction | RisingPoint.io">
+<meta property="og:description" content="Continuous model drift and bias monitoring, sub-5ms automated PII masking, GDPR/PDPA/PCI DSS/SOC2 compliance controls, and immutable cryptographic audit trails.">
+<meta property="og:url" content="https://risingpoint.io/capabilities/ai-governance">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://risingpoint.io/#organization", "name": "RisingPoint.io", "alternateName": "Rising Point Technologies", "url": "https://risingpoint.io/", "logo": "https://risingpoint.io/assets/img/logo-mark.svg", "slogan": "AI-Native Enterprise Infrastructure.", "description": "AI-Native Enterprise Infrastructure, Autonomous Agent Builders, Fintech Solutions, AI Governance Engines, Voice Systems, and Zero-Trust Workflow Orchestration.", "areaServed": ["European Union", "GCC", "Asia-Pacific", "North America"], "knowsAbout": ["Enterprise AI Agent Builder", "Conversational Agentic AI", "Autonomous Voice AI", "Fintech & Neo-Banking Platforms", "AI Debt Collections Engine", "DuitNow QR ISO 8583 Payment Gateway", "AI Governance & Drift Control", "Insurance Sales & Distribution Automation", "Model Context Protocol (MCP)"], "publishingPrinciples": "https://risingpoint.io/security", "contactPoint": {"@type": "ContactPoint", "email": "hello@risingpoint.io", "contactType": "sales"}}</script>
+</head>
+<body>
+
+<header class="site-nav" id="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="../index.html" aria-label="RisingPoint.io home">
+      <img src="../assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span class="wordmark">Rising<em>Point</em></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li class="has-dropdown active">
+          <a class="nav-item" href="../capabilities/intelligent-automation.html">Capabilities &amp; Products <svg class="car" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dropdown-menu"><a href="../capabilities/intelligent-automation.html"><strong>Enterprise Agent Builder</strong><span>Visual drag-and-drop canvas to production API</span></a><a href="../capabilities/bi-analytics.html"><strong>Conversational Agentic AI</strong><span>Natural-language data intelligence & voice</span></a><a href="../capabilities/supply-chain-ai.html"><strong>Supply Chain & Procurement AI</strong><span>Autonomous SCM agents & ledger validation</span></a><a href="../capabilities/ai-governance.html"><strong>AI Governance Engine</strong><span>Drift control, PII redaction & audit trails</span></a></div>
+        </li>
+        <li class="has-dropdown">
+          <a class="nav-item" href="../industries/fintech-insurance.html">Industries <svg class="car" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dropdown-menu"><a href="../industries/fintech-insurance.html"><strong>Fintech, Banking & Insurance</strong><span>Neo-banking, collections, DuitNow QR & underwriting</span></a><a href="../industries/energy.html"><strong>Energy & Utilities</strong><span>Upstream analytics & HSE voice reporting</span></a><a href="../industries/automotive.html"><strong>Automotive & OEM</strong><span>Dealer networks & demand analytics</span></a><a href="../industries/fmcg-distribution.html"><strong>FMCG, Retail & Distribution</strong><span>Digital workers for inventory & routing</span></a><a href="../industries/travel-retail-ai.html"><strong>Travel & Hospitality Retail</strong><span>Dynamic pricing & booking workers</span></a></div>
+        </li>
+        <li><a class="nav-item" href="../security.html">Security &amp; Governance</a></li>
+        <li><a class="nav-item" href="../case-studies.html">Case Studies</a></li>
+        <li><a class="nav-item" href="../knowledge-hub.html">Knowledge Hub</a></li>
+        <li><a class="nav-item" href="../team.html">Leadership</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-primary nav-cta" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Schedule AI Audit</a>
+      <button class="burger" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-panel" id="mobile-panel">
+  <p class="m-group">Capabilities &amp; Products</p>
+  <a class="m-link" href="../capabilities/intelligent-automation.html">Enterprise Agent Builder</a><a class="m-link" href="../capabilities/bi-analytics.html">Conversational Agentic AI</a><a class="m-link" href="../capabilities/supply-chain-ai.html">Supply Chain & Procurement AI</a><a class="m-link" href="../capabilities/ai-governance.html">AI Governance Engine</a>
+  <p class="m-group">Industries</p>
+  <a class="m-link" href="../industries/fintech-insurance.html">Fintech, Banking & Insurance</a><a class="m-link" href="../industries/energy.html">Energy & Utilities</a><a class="m-link" href="../industries/automotive.html">Automotive & OEM</a><a class="m-link" href="../industries/fmcg-distribution.html">FMCG, Retail & Distribution</a><a class="m-link" href="../industries/travel-retail-ai.html">Travel & Hospitality Retail</a>
+  <p class="m-group">Company &amp; Knowledge</p>
+  <a class="m-link" href="../security.html">Security &amp; AI Governance</a>
+  <a class="m-link" href="../case-studies.html">Case Studies &amp; ROI</a>
+  <a class="m-link" href="../knowledge-hub.html">Knowledge Hub</a>
+  <a class="m-link" href="../faq.html">Enterprise FAQs</a>
+  <a class="m-link" href="../team.html">Leadership Team</a>
+  <a class="m-link" href="../careers.html">30-Day Deployment &amp; Careers</a>
+  <a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Schedule AI Audit</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="crumb"><span>Capabilities</span><span>/</span><b>AI Governance Engine</b></div>
+    <span class="kicker reveal in-view"><span class="dot"></span>RisingPoint.io · AI-Native Enterprise Engineering.</span>
+    <h1 class="display" style="margin-top:1.3rem;font-size:clamp(2.3rem,4.4vw,3.6rem)">Continuous AI Model Monitoring,<br>Guardrails &amp; Auditability.</h1>
+    <p class="lede">Enterprise-wide control, safety, and regulatory compliance for production LLMs and autonomous agents. Every decision, automated data manipulation, and agent routing writes a permanent, human-readable justification log.</p>
+    <div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <span class="eyebrow">Core Capabilities</span>
+    <h2 class="section-title reveal">Compliance you can replay, not reconstruct.</h2>
+    <div class="cards-grid" style="margin-top:2.4rem"><article class="cap-card glass reveal"><span class="icn "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a4 4 0 0 0-4 4v.5A3.5 3.5 0 0 0 5 12a3.5 3.5 0 0 0 3 3.46V16a4 4 0 0 0 8 0v-.54A3.5 3.5 0 0 0 19 12a3.5 3.5 0 0 0-3-3.5V8a4 4 0 0 0-4-4z"/><path d="M12 4v16"/></svg></span><h3>Real-Time Model Drift &amp; Bias Monitoring</h3><p>Tracks model drift, output entropy, and response accuracy across multi-LLM deployments, auto-routing calls to fallback models when performance thresholds dip.</p></article><article class="cap-card glass reveal"><span class="icn violet"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Automated PII Masking &amp; Redaction</h3><p>Intercepts inputs and outputs at the sub-5ms security proxy level to strip sensitive personal data, payment information, and confidential enterprise IP.</p></article><article class="cap-card glass reveal"><span class="icn blue"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 7"/></svg></span><h3>Regulatory Compliance Framework</h3><p>Native compliance controls aligned with GDPR, PDPA, PCI DSS, SOC2, and financial and insurance regulator guidelines across the EU, GCC, APAC and US.</p></article><article class="cap-card glass reveal"><span class="icn "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Immutable Audit Trail</h3><p>Logs every prompt, agent reasoning path, tool invocation, and decision output in append-only cryptographic databases for regulatory reporting.</p></article></div>
+    <div class="stat-line" style="margin-top:1.6rem">
+      <span class="stat-pill v">GDPR</span><span class="stat-pill v">PDPA</span><span class="stat-pill v">HIPAA</span>
+      <span class="stat-pill b">PCI DSS</span><span class="stat-pill b">SOC2</span><span class="stat-pill b">Swiss FADP</span>
+      <span class="stat-pill">QCMA</span><span class="stat-pill">NDMO</span><span class="stat-pill">SAMA</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <span class="eyebrow">Interactive Compliance Inspector</span>
+    <h2 class="section-title reveal">Open any decision. Read its reasoning.</h2>
+    <p class="lede reveal">Every system action carries an immutable justification log. Select an event to inspect its full explainable index.</p>
+    <div class="inspector-list" style="margin-top:2rem;max-width:44rem"><button class="inspect-row" data-title="Payment Rescheduled" data-input="caller_id=+971••••4921 · account=LN-88213 · intent=reschedule · promised_date=2026-09-04" data-model="v4.2-Audit · GPT-4o + Claude 3.5 Sonnet cross-check" data-logic="IF intent == reschedule AND risk_score < 0.35 THEN write promise_to_pay(account, date) AND send SMS confirmation." data-hash="eyJhbGciOiJFZERTQSJ9.UjBzaEF1ZGl0VG9rZW5fUmlzaW5nUG9pbnRfOTIxNA" data-metric="EXPLAINABLE INDEX · 0.97">
+<span class="st"></span><span><b>Payment Rescheduled</b><small>Voice Agent · Collections</small></span><span class="go">OPEN INDEX →</span></button><button class="inspect-row" data-title="Ledger Line Corrected" data-input="invoice=INV-30921 · po=#49201 · delta=−$412.90 · terms=Net-45" data-model="v4.2-Audit · dual-model reconciliation scoring" data-logic="IF abs(invoice_total − (po_total − credits)) > tolerance THEN propose correction AND require dual-model consensus." data-hash="eyJhbGciOiJFZERTQSJ9.RGVkX0xlZGdlcl9WZXJpZmljYXRpb25fNDkyMDFfMg" data-metric="EXPLAINABLE INDEX · 0.94">
+<span class="st"></span><span><b>Ledger Line Corrected</b><small>Procurement Validation</small></span><span class="go">OPEN INDEX →</span></button><button class="inspect-row" data-title="Dispute Escalated to Human Reviewer" data-input="dispute=D-7741 · consensus=0.69 · threshold=0.75 · source_docs=4 attached" data-model="v4.2-Audit · disagreement above threshold" data-logic="IF consensus_score < threshold THEN route_to_human_reviewer WITH source_documents ATTACHED." data-hash="eyJhbGciOiJFZERTQSJ9.RXNjYWxhdGlvbl9Ub2tlbl9EPTc3NDFfUHJvb2Y" data-metric="EXPLAINABLE INDEX · 0.99">
+<span class="st"></span><span><b>Dispute Escalated to Human Reviewer</b><small>Vendor Billing</small></span><span class="go">OPEN INDEX →</span></button><button class="inspect-row" data-title="Case Closed & Logged" data-input="ticket=HD-55210 · kb_hits=3 · resolution_confidence=0.96" data-model="v4.2-Audit · helpdesk resolution policy" data-logic="WHEN resolution_confidence ≥ 0.9 THEN close_ticket() AND append_summary(customer_facing=true)." data-hash="eyJhbGciOiJFZERTQSJ9.SGVscGRlc2tfQ2xvc2VfSEQ1NTIxMF9zdW1tYXJ5" data-metric="EXPLAINABLE INDEX · 0.96">
+<span class="st"></span><span><b>Case Closed & Logged</b><small>Autonomous Helpdesk L1</small></span><span class="go">OPEN INDEX →</span></button></div>
+  </div>
+</section>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Explainable index detail">
+  <div class="drawer-head">
+    <div>
+      <span class="panel-label">Regulator Compliance Metric</span>
+      <h3 id="d-title" style="font-size:1.12rem;color:#fff;line-height:1.3">—</h3>
+      <span class="stat-pill" style="margin-top:.6rem;display:inline-flex" id="d-metric">—</span>
+    </div>
+    <button class="drawer-close" aria-label="Close panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <dl>
+    <div><dt>Input Parameters</dt><dd id="d-input">—</dd></div>
+    <div><dt>Model Version</dt><dd id="d-model">—</dd></div>
+    <div><dt>Plain-Text Logic</dt><dd id="d-logic" style="font-family:var(--mono);font-size:.78rem;background:#050B09;border:1px solid var(--line);border-radius:10px;padding:.8rem">—</dd></div>
+    <div><dt>Tamper-Proof Verification Hash · JWT / AES-256</dt><dd class="hash" id="d-hash">—</dd></div>
+  </dl>
+</aside>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="glass cta-band reveal">
+      <h2>Governance is the runtime, not a report.</h2>
+      <p>Deploy agents whose every action is redacted, drift-scored, logged and replayable for any regulator &mdash; by design.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-lg" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a>
+        <a class="btn btn-ghost btn-lg" href="../case-studies.html">View Case Studies &amp; ROI</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-telemetry"><span class="tele-chip">&lt; 2.0s Voice Latency</span><span class="tele-chip">&lt; 5ms Security Proxy</span><span class="tele-chip">98.2% Resolution Accuracy</span><span class="tele-chip">99.9% Uptime SLA</span><span class="tele-chip">AES-256 / TLS 1.3</span></div>
+    <div class="foot-clients">
+      <p class="foot-heading">Trusted by global enterprise &amp; commercial leaders</p>
+      <div class="foot-client-row"><span class="client-chip">Liberty Insurance</span><span class="client-chip">xtralife</span><span class="client-chip">COACH</span><span class="client-chip">PMC</span><span class="client-chip">Kurnia Insurans</span><span class="client-chip">Boost</span><span class="client-chip">Edgepoint Infrastructure</span><span class="client-chip">Axiata</span><span class="client-chip">Valiram Group</span><span class="client-chip">MABC</span></div>
+    </div>
+    <div class="footer-grid">
+      <div class="foot-brand">
+        <img src="../assets/img/logo-mark.svg" alt="" width="38" height="38">
+        <div class="wordmark">Rising<em>Point</em></div>
+        <p>RisingPoint.io — AI-Native Enterprise Infrastructure, Agent Builders, Fintech Systems, Insurance, Healthcare, Retail &amp; Autonomous Intelligence.</p>
+        <p class="foot-footprint">European Union (EU) &nbsp;|&nbsp; GCC &amp; Middle East &nbsp;|&nbsp; Asia-Pacific (APAC) &nbsp;|&nbsp; North America Expansion</p>
+        <div class="cloud-chips">
+          <span>AWS</span><span>Azure</span><span>GCP</span><span>Sovereign Private Cloud</span><span>Air-Gapped</span>
+        </div>
+      </div>
+      <div>
+        <p class="foot-heading">Capabilities &amp; Products</p>
+        <ul class="foot-links">
+          <li><a href="../capabilities/intelligent-automation.html">Enterprise Agent Builder</a></li><li><a href="../capabilities/bi-analytics.html">Conversational Agentic AI</a></li><li><a href="../capabilities/supply-chain-ai.html">Supply Chain & Procurement AI</a></li><li><a href="../capabilities/ai-governance.html">AI Governance Engine</a></li>
+          <li><a href="../capabilities/intelligent-automation.html">45-Action MCP Server</a></li>
+          <li><a href="../industries/fintech-insurance.html">Insurance Distribution Workflows</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-heading">Fintech &amp; Banking</p>
+        <ul class="foot-links"><li><a href="../industries/fintech-insurance.html">Neo-Banking Platform</a></li><li><a href="../industries/fintech-insurance.html">AI Debt Collections Engine</a></li><li><a href="../industries/fintech-insurance.html">Real-Time Fraud &amp; Risk AI</a></li><li><a href="../industries/fintech-insurance.html">DuitNow QR / ISO 8583 Gateway</a></li><li><a href="../industries/fintech-insurance.html">Dynamic KYC / KYB</a></li><li><a href="../industries/fintech-insurance.html">Unified CDP</a></li></ul>
+      </div>
+      <div>
+        <p class="foot-heading">Security &amp; Governance</p>
+        <ul class="foot-links"><li><a href="../security.html">Zero-Trust Security Proxy</a></li><li><a href="../security.html">Sovereign Cloud</a></li><li><a href="../security.html">Air-Gapped Topology</a></li><li><a href="../capabilities/ai-governance.html">Model Drift Controls</a></li><li><a href="../capabilities/ai-governance.html">PII Redaction</a></li><li><a href="../security.html">GDPR / PDPA / PCI DSS Alignment</a></li></ul>
+      </div>
+      <div>
+        <p class="foot-heading">Company &amp; Knowledge</p>
+        <ul class="foot-links"><li><a href="../team.html">Leadership Team</a></li><li><a href="../careers.html">30-Day Deployment Model</a></li><li><a href="../case-studies.html">Client Case Studies</a></li><li><a href="../knowledge-hub.html">Knowledge Hub &amp; Documentation</a></li><li><a href="../faq.html">Enterprise FAQs</a></li><li><a href="mailto:hello@risingpoint.io">hello@risingpoint.io</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 RisingPoint.io. All rights reserved.</p>
+      <div class="badge-row">
+        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>GDPR &amp; PDPA Aligned</span>
+        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>PCI DSS &amp; SOC2 Controls</span>
+        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>AES-256 / TLS 1.3</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

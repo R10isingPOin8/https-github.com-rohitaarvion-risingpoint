@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero-Trust Security & AI Governance Architecture | RisingPoint.io</title>
+<meta name="description" content="Cryptographic encryption (AES-256 / TLS 1.3), sub-5ms security proxies, strict PII redaction, and global data sovereignty compliance (GDPR, PDPA, PCI DSS).">
+<meta name="keywords" content="Zero-Trust AI, AI Security Proxy, Sovereign Cloud AI, Air-Gapped AI Deployment, GDPR PDPA PCI DSS AI Compliance">
+<link rel="canonical" href="https://risingpoint.io/security">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RisingPoint.io">
+<meta property="og:title" content="Zero-Trust Security & AI Governance Architecture | RisingPoint.io">
+<meta property="og:description" content="Cryptographic encryption (AES-256 / TLS 1.3), sub-5ms security proxies, strict PII redaction, and global data sovereignty compliance (GDPR, PDPA, PCI DSS).">
+<meta property="og:url" content="https://risingpoint.io/security">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://risingpoint.io/#organization", "name": "RisingPoint.io", "alternateName": "Rising Point Technologies", "url": "https://risingpoint.io/", "logo": "https://risingpoint.io/assets/img/logo-mark.svg", "slogan": "AI-Native Enterprise Infrastructure.", "description": "AI-Native Enterprise Infrastructure, Autonomous Agent Builders, Fintech Solutions, AI Governance Engines, Voice Systems, and Zero-Trust Workflow Orchestration.", "areaServed": ["European Union", "GCC", "Asia-Pacific", "North America"], "knowsAbout": ["Enterprise AI Agent Builder", "Conversational Agentic AI", "Autonomous Voice AI", "Fintech & Neo-Banking Platforms", "AI Debt Collections Engine", "DuitNow QR ISO 8583 Payment Gateway", "AI Governance & Drift Control", "Insurance Sales & Distribution Automation", "Model Context Protocol (MCP)"], "publishingPrinciples": "https://risingpoint.io/security", "contactPoint": {"@type": "ContactPoint", "email": "hello@risingpoint.io", "contactType": "sales"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can RisingPoint be deployed on private or air-gapped infrastructure?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. RisingPoint is cloud-agnostic and deployable across AWS, Azure, Google Cloud, regional sovereign clouds, private VPCs, and fully air-gapped on-premises data centers for organizations with strict data residency requirements."}}, {"@type": "Question", "name": "How do you prevent LLMs from training on our proprietary data?", "acceptedAnswer": {"@type": "Answer", "text": "Zero enterprise data is ever used to train public models. We deploy zero-retention API endpoints and private, dedicated model instances where your data is encrypted at rest (AES-256) and in transit (TLS 1.3). Your proprietary data, knowledge bases, and logs remain 100% your intellectual property."}}, {"@type": "Question", "name": "What exactly does the sub-5ms security proxy do?", "acceptedAnswer": {"@type": "Answer", "text": "Every inbound prompt and outbound completion passes through an edge proxy that strips personally identifiable information, payment data and confidential enterprise IP, defends against prompt injection, and applies toxicity filtering — all inside a sub-5ms budget so end-user latency is unaffected."}}]}</script>
+</head>
+<body>
+
+<header class="site-nav" id="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="RisingPoint.io home">
+      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
+      <span class="wordmark">Rising<em>Point</em></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a class="nav-item" href="capabilities/intelligent-automation.html">Capabilities &amp; Products <svg class="car" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dropdown-menu"><a href="capabilities/intelligent-automation.html"><strong>Enterprise Agent Builder</strong><span>Visual drag-and-drop canvas to production API</span></a><a href="capabilities/bi-analytics.html"><strong>Conversational Agentic AI</strong><span>Natural-language data intelligence & voice</span></a><a href="capabilities/supply-chain-ai.html"><strong>Supply Chain & Procurement AI</strong><span>Autonomous SCM agents & ledger validation</span></a><a href="capabilities/ai-governance.html"><strong>AI Governance Engine</strong><span>Drift control, PII redaction & audit trails</span></a></div>
+        </li>
+        <li class="has-dropdown">
+          <a class="nav-item" href="industries/fintech-insurance.html">Industries <svg class="car" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="dropdown-menu"><a href="industries/fintech-insurance.html"><strong>Fintech, Banking & Insurance</strong><span>Neo-banking, collections, DuitNow QR & underwriting</span></a><a href="industries/energy.html"><strong>Energy & Utilities</strong><span>Upstream analytics & HSE voice reporting</span></a><a href="industries/automotive.html"><strong>Automotive & OEM</strong><span>Dealer networks & demand analytics</span></a><a href="industries/fmcg-distribution.html"><strong>FMCG, Retail & Distribution</strong><span>Digital workers for inventory & routing</span></a><a href="industries/travel-retail-ai.html"><strong>Travel & Hospitality Retail</strong><span>Dynamic pricing & booking workers</span></a></div>
+        </li>
+        <li class="active"><a class="nav-item" href="security.html">Security &amp; Governance</a></li>
+        <li><a class="nav-item" href="case-studies.html">Case Studies</a></li>
+        <li><a class="nav-item" href="knowledge-hub.html">Knowledge Hub</a></li>
+        <li><a class="nav-item" href="team.html">Leadership</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-primary nav-cta" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Schedule AI Audit</a>
+      <button class="burger" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-panel" id="mobile-panel">
+  <p class="m-group">Capabilities &amp; Products</p>
+  <a class="m-link" href="capabilities/intelligent-automation.html">Enterprise Agent Builder</a><a class="m-link" href="capabilities/bi-analytics.html">Conversational Agentic AI</a><a class="m-link" href="capabilities/supply-chain-ai.html">Supply Chain & Procurement AI</a><a class="m-link" href="capabilities/ai-governance.html">AI Governance Engine</a>
+  <p class="m-group">Industries</p>
+  <a class="m-link" href="industries/fintech-insurance.html">Fintech, Banking & Insurance</a><a class="m-link" href="industries/energy.html">Energy & Utilities</a><a class="m-link" href="industries/automotive.html">Automotive & OEM</a><a class="m-link" href="industries/fmcg-distribution.html">FMCG, Retail & Distribution</a><a class="m-link" href="industries/travel-retail-ai.html">Travel & Hospitality Retail</a>
+  <p class="m-group">Company &amp; Knowledge</p>
+  <a class="m-link" href="security.html">Security &amp; AI Governance</a>
+  <a class="m-link" href="case-studies.html">Case Studies &amp; ROI</a>
+  <a class="m-link" href="knowledge-hub.html">Knowledge Hub</a>
+  <a class="m-link" href="faq.html">Enterprise FAQs</a>
+  <a class="m-link" href="team.html">Leadership Team</a>
+  <a class="m-link" href="careers.html">30-Day Deployment &amp; Careers</a>
+  <a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Schedule AI Audit</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="crumb"><span>Platform</span><span>/</span><b>Security &amp; AI Governance</b></div>
+    <span class="kicker reveal in-view"><span class="dot"></span>RisingPoint.io&nbsp;&middot;&nbsp;AI-Native Enterprise Engineering.</span>
+    <h1 class="display" style="margin-top:1.3rem;font-size:clamp(2.2rem,4.2vw,3.4rem)">Zero-Trust Security &amp; AI Governance Architecture.</h1>
+    <p class="lede">Cryptographic encryption (AES-256 / TLS 1.3), sub-5ms security proxies, strict PII redaction, and global data sovereignty compliance across GDPR, PDPA and PCI DSS.</p>
+    <div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="metrics-grid">
+      <div class="metric-card glass reveal">
+  <div class="metric-value" data-count="5" data-prefix="&lt;" data-suffix="ms">&lt;</div>
+  <div class="metric-label">Edge Security Proxy Latency</div>
+  <div class="metric-sub">PII redaction &amp; injection defense per request</div>
+</div>
+      <div class="metric-card glass reveal" style="--d:80ms">
+  <div class="metric-value is-text" >AES-256</div>
+  <div class="metric-label">Encryption at Rest</div>
+  <div class="metric-sub">Vector stores, memory states &amp; prompt logs</div>
+</div>
+      <div class="metric-card glass reveal" style="--d:160ms">
+  <div class="metric-value is-text" >TLS 1.3</div>
+  <div class="metric-label">Encryption in Transit</div>
+  <div class="metric-sub">Voice streams, webhooks &amp; chat sockets</div>
+</div>
+      <div class="metric-card glass reveal" style="--d:240ms">
+  <div class="metric-value" data-count="99.9" data-suffix="%"></div>
+  <div class="metric-label">Platform SLA Uptime Availability</div>
+  <div class="metric-sub">Managed, sovereign &amp; air-gapped estates</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <span class="eyebrow">Comprehensive Security &amp; Governance Matrix</span>
+    <h2 class="section-title reveal">Every control, with its operational outcome.</h2>
+    <div class="table-wrap reveal" style="margin-top:2rem">
+      <table class="data-table">
+        <thead><tr><th>Security &amp; Governance Layer</th><th>Technical Baseline Specification</th><th>Enterprise Operational Outcome</th></tr></thead>
+        <tbody><tr><td>Data Encryption at Rest</td><td>AES-256 Cryptographic Standard</td><td style='color:var(--emerald)'>Secures vector stores, memory states, prompt logs, and database pipelines.</td></tr><tr><td>Data Encryption in Transit</td><td>TLS 1.3 Mandatory Tunneling</td><td style='color:var(--emerald)'>Encrypts voice streams, API webhooks, and real-time chat sockets.</td></tr><tr><td>Edge Security Proxy Latency</td><td>Sub-5 Milliseconds (&lt; 5ms)</td><td style='color:var(--emerald)'>Performs real-time PII redaction, prompt injection defense, and toxicity filtering.</td></tr><tr><td>AI Governance &amp; Drift Control</td><td>Continuous Model Monitoring</td><td style='color:var(--emerald)'>Auto-detects model accuracy drift, hallucination rates, and enforces fallback routing.</td></tr><tr><td>Regulatory Compliance Controls</td><td>GDPR, PDPA, PCI DSS, SOC2 Aligned</td><td style='color:var(--emerald)'>Built-in controls for regional data privacy laws across EU, GCC, APAC, and US.</td></tr><tr><td>Deployment Topologies</td><td>Managed Cloud, Sovereign, Air-Gapped</td><td style='color:var(--emerald)'>Supports fully isolated, private VPC, and on-premises deployments.</td></tr></tbody>
+      </table>
+    </div>
+    <div class="stat-line" style="margin-top:1.6rem">
+      <span class="stat-pill v">GDPR</span><span class="stat-pill v">PDPA</span><span class="stat-pill b">PCI DSS</span>
+      <span class="stat-pill b">SOC2</span><span class="stat-pill">Financial &amp; Insurance Regulator Guidelines</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <span class="eyebrow">Deployment Topologies</span>
+    <h2 class="section-title reveal">Run it where your regulator requires.</h2>
+    <div class="cards-grid" style="margin-top:2.4rem"><article class="cap-card glass reveal"><span class="icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Managed Cloud</h3><p>AWS, Azure and Google Cloud regions with dedicated tenancy, zero-retention model endpoints and customer-managed keys.</p></article><article class="cap-card glass reveal"><span class="icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Sovereign Cloud</h3><p>In-country regional sovereign clouds for jurisdictions with strict data residency mandates across the EU, GCC and APAC.</p></article><article class="cap-card glass reveal"><span class="icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Private VPC</h3><p>Deployed inside your own cloud account. Inference, vector stores and audit ledgers never leave your network perimeter.</p></article><article class="cap-card glass reveal"><span class="icn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Air-Gapped On-Premises</h3><p>Fully isolated data-centre topology with no outbound internet path, for defence-grade and central-banking environments.</p></article></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal">
+        <span class="eyebrow">Governance Engine</span>
+        <h2 class="section-sub">Continuous model monitoring, guardrails &amp; auditability.</h2>
+        <p class="lede">The AI Governance Engine sits inside the core proxy layer. It tracks model drift, output entropy, and response accuracy across multi-LLM deployments, auto-routing calls to fallback models when performance thresholds dip.</p>
+        <p class="lede" style="margin-top:.9rem">Every prompt, agent reasoning path, tool invocation, and decision output is logged in append-only cryptographic databases for regulatory reporting.</p>
+        <div class="btn-row"><a class="btn btn-ghost" href="capabilities/ai-governance.html">Inspect the Governance Engine</a></div>
+      </div>
+      <div class="panel glass reveal" style="--d:120ms">
+        <span class="panel-label">Request Path &mdash; Zero-Trust Proxy</span>
+        <ul class="agent-log">
+          <li><span class="t">t+0.0ms</span>inbound prompt received &middot; tenant=eu-west-sovereign</li>
+          <li><span class="t">t+1.2ms</span>PII scan &rarr; <span class="ok">4 entities redacted</span> (name, IBAN, phone, DOB)</li>
+          <li><span class="t">t+2.4ms</span>prompt-injection classifier &rarr; clean</li>
+          <li><span class="t">t+3.6ms</span>policy check &rarr; model allow-list enforced</li>
+          <li><span class="t">t+4.7ms</span><span class="badge-ok">4.7ms</span> forwarded to model router</li>
+          <li><span class="t">t+0.9s</span>completion returned &middot; toxicity filter pass &middot; audit hash written</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <span class="eyebrow">Security FAQ</span>
+    <h2 class="section-title reveal">What compliance teams ask first.</h2>
+    <div class="acc-set" style="margin-top:2.2rem"><details class="acc"><summary>Can RisingPoint be deployed on private or air-gapped infrastructure?</summary><div class="acc-body">Yes. RisingPoint is cloud-agnostic and deployable across AWS, Azure, Google Cloud, regional sovereign clouds, private VPCs, and fully air-gapped on-premises data centers for organizations with strict data residency requirements.</div></details><details class="acc"><summary>How do you prevent LLMs from training on our proprietary data?</summary><div class="acc-body">Zero enterprise data is ever used to train public models. We deploy zero-retention API endpoints and private, dedicated model instances where your data is encrypted at rest (AES-256) and in transit (TLS 1.3). Your proprietary data, knowledge bases, and logs remain 100% your intellectual property.</div></details><details class="acc"><summary>What exactly does the sub-5ms security proxy do?</summary><div class="acc-body">Every inbound prompt and outbound completion passes through an edge proxy that strips personally identifiable information, payment data and confidential enterprise IP, defends against prompt injection, and applies toxicity filtering &mdash; all inside a sub-5ms budget so end-user latency is unaffected.</div></details></div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="glass cta-band reveal">
+      <h2>Governance is the runtime, not a report.</h2>
+      <p>Deploy autonomous agents whose every action is redacted, scored, logged and replayable for any regulator &mdash; by design.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-lg" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a>
+        <a class="btn btn-ghost btn-lg" href="case-studies.html">View Case Studies &amp; ROI</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-telemetry"><span class="tele-chip">&lt; 2.0s Voice Latency</span><span class="tele-chip">&lt; 5ms Security Proxy</span><span class="tele-chip">98.2% Resolution Accuracy</span><span class="tele-chip">99.9% Uptime SLA</span><span class="tele-chip">AES-256 / TLS 1.3</span></div>
+    <div class="foot-clients">
+      <p class="foot-heading">Trusted by global enterprise &amp; commercial leaders</p>
+      <div class="foot-client-row"><span class="client-chip">Liberty Insurance</span><span class="client-chip">xtralife</span><span class="client-chip">COACH</span><span class="client-chip">PMC</span><span class="client-chip">Kurnia Insurans</span><span class="client-chip">Boost</span><span class="client-chip">Edgepoint Infrastructure</span><span class="client-chip">Axiata</span><span class="client-chip">Valiram Group</span><span class="client-chip">MABC</span></div>
+    </div>
+    <div class="footer-grid">
+      <div class="foot-brand">
+        <img src="assets/img/logo-mark.svg" alt="" width="38" height="38">
+        <div class="wordmark">Rising<em>Point</em></div>
+        <p>RisingPoint.io — AI-Native Enterprise Infrastructure, Agent Builders, Fintech Systems, Insurance, Healthcare, Retail &amp; Autonomous Intelligence.</p>
+        <p class="foot-footprint">European Union (EU) &nbsp;|&nbsp; GCC &amp; Middle East &nbsp;|&nbsp; Asia-Pacific (APAC) &nbsp;|&nbsp; North America Expansion</p>
+        <div class="cloud-chips">
+          <span>AWS</span><span>Azure</span><span>GCP</span><span>Sovereign Private Cloud</span><span>Air-Gapped</span>
+        </div>
+      </div>
+      <div>
+        <p class="foot-heading">Capabilities &amp; Products</p>
+        <ul class="foot-links">
+          <li><a href="capabilities/intelligent-automation.html">Enterprise Agent Builder</a></li><li><a href="capabilities/bi-analytics.html">Conversational Agentic AI</a></li><li><a href="capabilities/supply-chain-ai.html">Supply Chain & Procurement AI</a></li><li><a href="capabilities/ai-governance.html">AI Governance Engine</a></li>
+          <li><a href="capabilities/intelligent-automation.html">45-Action MCP Server</a></li>
+          <li><a href="industries/fintech-insurance.html">Insurance Distribution Workflows</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-heading">Fintech &amp; Banking</p>
+        <ul class="foot-links"><li><a href="industries/fintech-insurance.html">Neo-Banking Platform</a></li><li><a href="industries/fintech-insurance.html">AI Debt Collections Engine</a></li><li><a href="industries/fintech-insurance.html">Real-Time Fraud &amp; Risk AI</a></li><li><a href="industries/fintech-insurance.html">DuitNow QR / ISO 8583 Gateway</a></li><li><a href="industries/fintech-insurance.html">Dynamic KYC / KYB</a></li><li><a href="industries/fintech-insurance.html">Unified CDP</a></li></ul>
+      </div>
+      <div>
+        <p class="foot-heading">Security &amp; Governance</p>
+        <ul class="foot-links"><li><a href="security.html">Zero-Trust Security Proxy</a></li><li><a href="security.html">Sovereign Cloud</a></li><li><a href="security.html">Air-Gapped Topology</a></li><li><a href="capabilities/ai-governance.html">Model Drift Controls</a></li><li><a href="capabilities/ai-governance.html">PII Redaction</a></li><li><a href="security.html">GDPR / PDPA / PCI DSS Alignment</a></li></ul>
+      </div>
+      <div>
+        <p class="foot-heading">Company &amp; Knowledge</p>
+        <ul class="foot-links"><li><a href="team.html">Leadership Team</a></li><li><a href="careers.html">30-Day Deployment Model</a></li><li><a href="case-studies.html">Client Case Studies</a></li><li><a href="knowledge-hub.html">Knowledge Hub &amp; Documentation</a></li><li><a href="faq.html">Enterprise FAQs</a></li><li><a href="mailto:hello@risingpoint.io">hello@risingpoint.io</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 RisingPoint.io. All rights reserved.</p>
+      <div class="badge-row">
+        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>GDPR &amp; PDPA Aligned</span>
+        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>PCI DSS &amp; SOC2 Controls</span>
+        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>AES-256 / TLS 1.3</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
