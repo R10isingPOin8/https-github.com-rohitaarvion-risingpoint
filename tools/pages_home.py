@@ -126,7 +126,7 @@ def body(p):
             f'<span class="icn {icls[i]}">{icons[i]}</span><h3>{name}</h3><p>{desc}</p>' \
             f'<span class="card-link">Explore module</span></a>'
 
-    ind_tags = ["Financial Services", "Energy &amp; Utilities", "Automotive &amp; OEM", "FMCG &amp; Distribution", "Travel &amp; Retail"]
+    ind_tags = ["Financial Services", "Automotive &amp; OEM", "FMCG &amp; Distribution", "Travel &amp; Retail"]
     ind_subs = [
         "Neo-banking engines, AI collections, sub-second fraud scoring and insurance distribution workflows.",
         "Upstream asset analytics, multilingual HSE voice reporting and fuel intake logistics.",
@@ -158,6 +158,9 @@ def body(p):
         ("Bilateral Trade &amp; Commercial Expansion",
          "The impact of RisingPoint&rsquo;s Conversational Intelligence (Chat Assist) is profound. They&rsquo;ve transformed the way we engage with our customers and operate our business, driving growth and success. We&rsquo;re excited to continue this journey of innovation together.",
          "Matthew Barsing", "Vice Chairman, Australia Business Council / MABC"),
+        ("Digital Banking &amp; Payment Infrastructure",
+         "RisingPoint has been a trusted technology partner in helping us build, transform and scale our critical digital platforms. Their work has included building our settlement platform, integrating key payment rails including PayNet RPP for DuitNow QR Payments, and supporting our AI-powered Merchant Onboarding Platform. What sets RisingPoint apart is their focus on outcomes, not simply technology &mdash; they are responsive, pragmatic and committed to delivering practical solutions that create real value.",
+         "Ankur Jakhwal", "CEO, Boost Connect (Large Digital Bank &amp; Wallet)"),
     ]
     quote_cards = "".join(
         f'<figure class="quote-card glass reveal"><span class="tag">{tag}</span>'
@@ -182,9 +185,9 @@ def body(p):
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy reveal in-view">
-      <span class="kicker"><span class="dot"></span>RisingPoint.io&nbsp;&middot;&nbsp;AI-Native Enterprise Engineering.</span>
-      <h1 class="display">AI-Native Engineering Built for Production.<br><span class="grad-text">Re-Invested in Enterprise Scale.</span></h1>
-      <p class="lede">Move beyond static LLM prompts and traditional BI tools. RisingPoint combines an Enterprise Agent Builder, Conversational Agentic AI, sub-2s voice intelligence, full-stack Fintech engines, and robust AI Governance &mdash; customized for global leaders across financial services, insurance, retail, and infrastructure.</p>
+      <span class="kicker"><span class="dot"></span>Enterprise Agent Builder&nbsp;&middot;&nbsp;Conversational AI&nbsp;&middot;&nbsp;Fintech Systems&nbsp;&middot;&nbsp;AI Governance.</span>
+      <h1 class="display">AI That Turns Into<br><span class="grad-text">Business Action.</span></h1>
+      <p class="lede">RisingPoint engineers autonomous agents that don&rsquo;t just answer &mdash; they execute: rescheduling payments, issuing policies, resolving disputes and closing tickets. One platform combining an Enterprise Agent Builder, sub-2s Conversational Voice AI, full-stack Fintech engines, and AI Governance &mdash; built for global leaders across financial services, insurance, retail, and infrastructure.</p>
       <div class="btn-row">
         <a class="btn btn-primary btn-lg" href="{CTA_HREF}">Request an Enterprise AI Audit</a>
         <a class="btn btn-ghost btn-lg" href="{p}capabilities/intelligent-automation.html">Explore Agent Builder Spec</a>
@@ -237,7 +240,6 @@ def body(p):
 <section class="section">
   <div class="container">
     <span class="eyebrow">Client Executive Testimonials</span>
-    <h2 class="section-title reveal">What operators say after go-live.</h2>
     <div class="cards-grid" style="margin-top:2.4rem">{quote_cards}</div>
   </div>
 </section>

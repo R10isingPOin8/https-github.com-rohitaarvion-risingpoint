@@ -55,7 +55,7 @@ def auto_body(p):
         "The Enterprise AI Agent Builder:<br>Visual Drag-and-Drop to Production API.",
         "Empowers systems architects, engineers, and analysts to build, simulate, and orchestrate autonomous multi-agent networks in minutes &mdash; then ship them to a production API with guardrails, memory state and 45 pre-built MCP tool bindings intact.",
         p,
-        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
+        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
     ) + f"""
 <section class="section" style="padding-top:var(--sect-pad)">
   <div class="container">
@@ -189,7 +189,7 @@ def bi_body(p):
         "Sub-2s Voice &amp; Conversational Data Intelligence.<br>Replacing Legacy BI.",
         "Eliminates static Power BI dashboards by allowing leadership, staff, and customers to query live databases, synthesize operational insights, and execute actions via natural language conversational interfaces &mdash; across chat and PSTN/SIP telephone networks.",
         p,
-        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
+        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
     ) + f"""
 <section class="section">
   <div class="container">
@@ -269,7 +269,7 @@ def scm_body(p):
         "Two-Layer Autonomous Supply Chain &amp; Procurement Architecture.",
         "Move from reactive tracking to self-executing supply chains. Our SCM orchestration engines combine predictive statistical analysis with autonomous agent task execution and multi-model ledger validation.",
         p,
-        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
+        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
     ) + f"""
 <section class="section">
   <div class="container">
@@ -376,7 +376,7 @@ def gov_body(p):
         "Continuous AI Model Monitoring,<br>Guardrails &amp; Auditability.",
         "Enterprise-wide control, safety, and regulatory compliance for production LLMs and autonomous agents. Every decision, automated data manipulation, and agent routing writes a permanent, human-readable justification log.",
         p,
-        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
+        extra='<div class="btn-row"><a class="btn btn-primary" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
     ) + f"""
 <section class="section">
   <div class="container">

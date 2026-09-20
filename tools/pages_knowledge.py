@@ -27,7 +27,7 @@ FAQS = [
     ("Q5 &middot; Can RisingPoint be deployed on private or air-gapped infrastructure?",
      "Yes. RisingPoint is cloud-agnostic and deployable across AWS, Azure, Google Cloud, regional sovereign clouds, private VPCs, and fully air-gapped on-premises data centers for organizations with strict data residency requirements."),
     ("Q6 &middot; What regions does RisingPoint currently service?",
-     "RisingPoint is a global AI technology company actively delivering systems across the European Union (EU), GCC &amp; Middle East, Asia-Pacific (APAC), and expanding operations into North America."),
+     "RisingPoint is a global AI technology company actively delivering systems across the European Union (EU), GCC &amp; Middle East, Asia-Pacific (APAC)."),
 ]
 
 

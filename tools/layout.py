@@ -9,7 +9,6 @@ CAPS = [
 
 INDS = [
     ("fintech-insurance", "Fintech, Banking & Insurance", "Neo-banking, collections, DuitNow QR & underwriting"),
-    ("energy", "Energy & Utilities", "Upstream analytics & HSE voice reporting"),
     ("automotive", "Automotive & OEM", "Dealer networks & demand analytics"),
     ("fmcg-distribution", "FMCG, Retail & Distribution", "Digital workers for inventory & routing"),
     ("travel-retail-ai", "Travel & Hospitality Retail", "Dynamic pricing & booking workers"),
@@ -43,7 +42,7 @@ def org_schema():
             "Model Context Protocol (MCP)",
         ],
         "publishingPrinciples": "https://risingpoint.io/security",
-        "contactPoint": {"@type": "ContactPoint", "email": "hello@risingpoint.io", "contactType": "sales"},
+        "contactPoint": {"@type": "ContactPoint", "email": "sales-solution@risingpoint.io", "contactType": "sales"},
     }
 
 
@@ -144,7 +143,7 @@ def head(p, title, desc, kw, canonical_path, schemas):
 """
 
 
-CTA_HREF = "mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit"
+CTA_HREF = "mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit"
 CTA_LABEL = "Schedule AI Audit"
 
 
@@ -219,11 +218,59 @@ FOOT_TELEMETRY = ["&lt; 2.0s Voice Latency", "&lt; 5ms Security Proxy",
 CLIENT_ROSTER = ["Liberty Insurance", "xtralife", "COACH", "PMC", "Kurnia Insurans", "Boost",
                  "Edgepoint Infrastructure", "Axiata", "Valiram Group", "MABC"]
 
+CLIENT_LOGOS = {
+    "Liberty Insurance": ("liberty.png", "Liberty Insurance"),
+    "xtralife": ("xtralife.png", "xtralife"),
+    "PMC": ("pmc.png", "PMC"),
+    "Kurnia Insurans": ("kurnia.png", "Kurnia Insurans"),
+    "Boost": ("boost.png", "Boost"),
+    "Edgepoint Infrastructure": ("edgepoint.png", "Edgepoint Infrastructure"),
+    "Axiata": ("axiata.png", "Axiata"),
+    "Valiram Group": ("valiram.png", "Valiram Group"),
+    "MABC": ("crest.png", "Australia Business Council / MABC"),
+}
+
+
+def cookie_banner(p):
+    return f"""
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent" aria-live="polite">
+  <p>We use essential cookies to run this site securely. With your consent, we&rsquo;d also like to use optional analytics cookies to understand how the site is used. See our <a href="{p}privacy.html">Privacy &amp; Cookie Policy</a> for details, including how EU/EEA visitors&rsquo; rights under GDPR are handled.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-ghost btn-sm" id="cookie-reject">Essential Only</button>
+    <button type="button" class="btn btn-primary btn-sm" id="cookie-accept">Accept All</button>
+  </div>
+</div>
+<script>
+(function(){{
+  var KEY = "rp_cookie_consent";
+  var banner = document.getElementById("cookie-banner");
+  if(!banner) return;
+  function show(){{ banner.classList.add("is-visible"); }}
+  function hide(){{ banner.classList.remove("is-visible"); }}
+  function stored(){{ try {{ return localStorage.getItem(KEY); }} catch(e) {{ return null; }} }}
+  function save(v){{ try {{ localStorage.setItem(KEY, v); }} catch(e) {{}} }}
+  if(!stored()) show();
+  document.getElementById("cookie-accept").addEventListener("click", function(){{ save("all"); hide(); }});
+  document.getElementById("cookie-reject").addEventListener("click", function(){{ save("essential"); hide(); }});
+  document.querySelectorAll('[data-cookie-settings]').forEach(function(el){{
+    el.addEventListener("click", function(ev){{ ev.preventDefault(); show(); }});
+  }});
+}})();
+</script>
+"""
+
 
 def footer(p):
     badge = lambda label: f'<span class="trust-badge">{SHIELD_SVG}{label}</span>'
     telemetry = "".join(f'<span class="tele-chip">{t}</span>' for t in FOOT_TELEMETRY)
-    clients = "".join(f'<span class="client-chip">{c}</span>' for c in CLIENT_ROSTER)
+
+    def client_markup(c):
+        if c in CLIENT_LOGOS:
+            fname, alt = CLIENT_LOGOS[c]
+            return f'<img class="client-logo" src="{p}assets/img/clients/{fname}" alt="{alt}" loading="lazy">'
+        return f'<span class="client-chip">{c}</span>'
+
+    clients = "".join(client_markup(c) for c in CLIENT_ROSTER)
     col2 = [
         ("Neo-Banking Platform", f"{p}industries/fintech-insurance.html"),
         ("AI Debt Collections Engine", f"{p}industries/fintech-insurance.html"),
@@ -246,7 +293,8 @@ def footer(p):
         ("Client Case Studies", f"{p}case-studies.html"),
         ("Knowledge Hub &amp; Documentation", f"{p}knowledge-hub.html"),
         ("Enterprise FAQs", f"{p}faq.html"),
-        ("hello@risingpoint.io", "mailto:hello@risingpoint.io"),
+        ("Privacy &amp; Cookie Policy", f"{p}privacy.html"),
+        ("sales-solution@risingpoint.io", "mailto:sales-solution@risingpoint.io"),
     ]
     li = lambda items: "".join(f'<li><a href="{h}">{n}</a></li>' for n, h in items)
     return f"""
@@ -262,7 +310,7 @@ def footer(p):
         <img src="{p}assets/img/logo-mark.svg" alt="" width="38" height="38">
         <div class="wordmark">Rising<em>Point</em></div>
         <p>RisingPoint.io — AI-Native Enterprise Infrastructure, Agent Builders, Fintech Systems, Insurance, Healthcare, Retail &amp; Autonomous Intelligence.</p>
-        <p class="foot-footprint">European Union (EU) &nbsp;|&nbsp; GCC &amp; Middle East &nbsp;|&nbsp; Asia-Pacific (APAC) &nbsp;|&nbsp; North America Expansion</p>
+        <p class="foot-footprint">European Union (EU) &nbsp;|&nbsp; GCC &amp; Middle East &nbsp;|&nbsp; Asia-Pacific (APAC)</p>
         <div class="cloud-chips">
           <span>AWS</span><span>Azure</span><span>GCP</span><span>Sovereign Private Cloud</span><span>Air-Gapped</span>
         </div>
@@ -272,7 +320,7 @@ def footer(p):
         <ul class="foot-links">
           {"".join(f'<li><a href="{p}capabilities/{s}.html">{n}</a></li>' for s, n, _ in CAPS)}
           <li><a href="{p}capabilities/intelligent-automation.html">45-Action MCP Server</a></li>
-          <li><a href="{p}industries/fintech-insurance.html">Insurance Distribution Workflows</a></li>
+          <li><a href="{p}industries/fintech-insurance.html">Fintech &amp; Banking Systems</a></li>
         </ul>
       </div>
       <div>
@@ -289,7 +337,7 @@ def footer(p):
       </div>
     </div>
     <div class="foot-bottom">
-      <p>© 2026 RisingPoint.io. All rights reserved.</p>
+      <p>© 2026 RisingPoint.io. All rights reserved. &nbsp;·&nbsp; <a href="{p}privacy.html">Privacy &amp; Cookie Policy</a> &nbsp;·&nbsp; <a href="#" data-cookie-settings>Cookie Preferences</a></p>
       <div class="badge-row">
         {badge("GDPR &amp; PDPA Aligned")}
         {badge("PCI DSS &amp; SOC2 Controls")}
@@ -298,6 +346,7 @@ def footer(p):
     </div>
   </div>
 </footer>
+{cookie_banner(p)}
 <script src="{p}assets/js/main.js" defer></script>
 </body>
 </html>

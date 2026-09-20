@@ -78,6 +78,9 @@ QUOTES = [
     ("Bilateral Trade &amp; Commercial Expansion",
      "The impact of RisingPoint&rsquo;s Conversational Intelligence (Chat Assist) is profound. They&rsquo;ve transformed the way we engage with our customers and operate our business, driving growth and success. We&rsquo;re excited to continue this journey of innovation together.",
      "Matthew Barsing", "Vice Chairman, Australia Business Council / MABC"),
+    ("Digital Banking &amp; Payment Infrastructure",
+     "RisingPoint has been a trusted technology partner in helping us build, transform and scale our critical digital platforms. Their work has included building our settlement platform, integrating key payment rails including PayNet RPP for DuitNow QR Payments, and supporting our AI-powered Merchant Onboarding Platform. Throughout these engagements, RisingPoint has demonstrated strong technical expertise, agility and a deep understanding of our business and technology requirements. What sets RisingPoint apart is their focus on outcomes, not simply technology &mdash; they are responsive, pragmatic and committed to delivering practical solutions that create real value.",
+     "Ankur Jakhwal", "CEO, Boost Connect (Large Digital Bank &amp; Wallet)"),
 ]
 
 
@@ -94,10 +97,6 @@ def case_body(p):
         f'<figure class="quote-card glass reveal"><span class="tag">{tag}</span>'
         f'<blockquote>{q}</blockquote><cite><b>&mdash; {n}</b><span>{r}</span></cite></figure>'
         for tag, q, n, r in QUOTES
-    )
-    roster = "".join(
-        f'<article class="cap-card glass reveal"><h3>{n}</h3><p>{d}</p></article>'
-        for n, d in ROSTER
     )
 
     m1 = _metric("Automated Resolution Accuracy", "Multi-LLM verification &amp; reconciliation loop",
@@ -136,19 +135,10 @@ def case_body(p):
 <section class="section" style="padding-top:0">
   <div class="container">
     <span class="eyebrow">Client Executive Testimonials</span>
-    <h2 class="section-title reveal">What operators say after go-live.</h2>
     <div class="cards-grid" style="margin-top:2.4rem">{quote_cards}</div>
   </div>
 </section>
 
-<section class="section" style="padding-top:0">
-  <div class="container">
-    <span class="eyebrow">Global Enterprise Partner &amp; Client Roster</span>
-    <h2 class="section-title reveal">Where the platform runs today.</h2>
-    <p class="lede reveal">European Union (EU) &nbsp;&middot;&nbsp; GCC &amp; Middle East &nbsp;&middot;&nbsp; Asia-Pacific (APAC) &nbsp;&middot;&nbsp; North America Expansion</p>
-    <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:2.4rem">{roster}</div>
-  </div>
-</section>
 {cta_band(p, "Your benchmark could be next.", "Bring us one manual workflow. We will return a production deployment with contractually mapped ROI in 30 days.")}
 """
 
@@ -298,7 +288,7 @@ FAQ_DEPLOY = [
     ("Can RisingPoint be deployed on private or air-gapped infrastructure?",
      "Yes. RisingPoint is cloud-agnostic and deployable across AWS, Azure, Google Cloud, regional sovereign clouds, private VPCs, and fully air-gapped on-premises data centers for organizations with strict data residency requirements."),
     ("What regions does RisingPoint currently service?",
-     "RisingPoint is a global AI technology company actively delivering systems across the European Union (EU), GCC &amp; Middle East, Asia-Pacific (APAC), and expanding operations into North America."),
+     "RisingPoint is a global AI technology company actively delivering systems across the European Union (EU), GCC &amp; Middle East, Asia-Pacific (APAC)."),
 ]
 
 FAQ_SECURITY = [

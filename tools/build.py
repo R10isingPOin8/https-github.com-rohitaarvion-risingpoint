@@ -7,6 +7,7 @@ import pages_industries as inds
 import pages_company as co
 import pages_security as sec
 import pages_knowledge as kb
+import pages_privacy as priv
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -73,15 +74,6 @@ PAGES = [
         canonical="/industries/fintech-insurance",
         schemas=[],
         body=inds.fintech_body,
-    ),
-    dict(
-        out="industries/energy.html", depth=1, active="industries",
-        title="Enterprise AI Solutions for Energy & Utilities | RisingPoint.io",
-        desc="Production AI for global energy networks. Upstream asset analytics, multilingual HSE voice incident reporting, and fuel intake logistics.",
-        kw="Energy AI Solutions, Upstream Asset Analytics, HSE Voice Reporting, Fuel Intake Logistics",
-        canonical="/industries/energy",
-        schemas=[],
-        body=inds.energy_body,
     ),
     dict(
         out="industries/automotive.html", depth=1, active="industries",
@@ -154,6 +146,15 @@ PAGES = [
         canonical="/faq",
         schemas=[{"faq": co.FAQ_PRODUCT + co.FAQ_DEPLOY + co.FAQ_SECURITY + co.FAQ_COMMERCIAL}],
         body=co.faq_body,
+    ),
+    dict(
+        out="privacy.html", depth=0, active="privacy",
+        title="Privacy & Cookie Policy | RisingPoint.io",
+        desc="How RisingPoint.io uses cookies, your choices as an EU/EEA visitor under GDPR, and our data controller contact details.",
+        kw="Privacy Policy, Cookie Policy, GDPR Compliance, Cookie Consent",
+        canonical="/privacy",
+        schemas=[{"faq": priv.FAQS}],
+        body=priv.privacy_body,
     ),
 ]
 

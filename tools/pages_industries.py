@@ -10,13 +10,13 @@ def _head(section, current, kicker, title_html, lede):
     <span class="kicker reveal in-view"><span class="dot"></span>{kicker}</span>
     <h1 class="display" style="margin-top:1.3rem;font-size:clamp(2.3rem,4.4vw,3.6rem)">{title_html}</h1>
     <p class="lede">{lede}</p>
-    <div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>
+    <div class="btn-row"><a class="btn btn-primary" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>
   </div>
 </section>
 """
 
 
-CTA_BTN = '<div class="btn-row"><a class="btn btn-primary" href="mailto:hello@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
+CTA_BTN = '<div class="btn-row"><a class="btn btn-primary" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a></div>'
 
 
 def energy_body(p):
