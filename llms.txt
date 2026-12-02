@@ -1,0 +1,23 @@
+# RisingPoint
+
+> RisingPoint builds governed enterprise AI for regulated industries: agents, automation and a deterministic AI Governance Engine that checks every action an AI agent proposes before it reaches your systems. Industries: financial services, banking, insurance, payments and fintech, healthcare, logistics, transportation, automotive, energy, retail and e-commerce, manufacturing. Contact: sales-solution@risingpoint.io. Careers: careers@risingpoint.io.
+
+## Products
+- [AI Governance Engine](https://risingpoint.io/products/governance-engine): deterministic runtime policy proxy between AI agents and systems of record; sub-5 ms checks; hash-chained audit evidence. Not an LLM.
+- [Enterprise Agent Builder Studio](https://risingpoint.io/products/agent-builder): design, simulate and orchestrate multi-step agents with approved tool bindings and human approval points.
+- [Tara voice and conversational AI](https://risingpoint.io/products/tara): voice, web chat, WhatsApp, SMS and email assistant that uses only approved knowledge.
+- [Intelligent Process Automation](https://risingpoint.io/products/process-automation)
+- [Fintech and Payments](https://risingpoint.io/products/fintech)
+- [Risk OS](https://risingpoint.io/products/risk-os)
+- [Insurance engagement](https://risingpoint.io/products/insurance)
+- [Supply chain and procurement AI](https://risingpoint.io/products/procurement)
+
+## Industries
+- [Financial services](https://risingpoint.io/industries/financial-services), [Banking](https://risingpoint.io/industries/banking), [Insurance](https://risingpoint.io/industries/insurance), [Payments and fintech](https://risingpoint.io/industries/fintech-payments), [Healthcare](https://risingpoint.io/industries/healthcare), [Logistics](https://risingpoint.io/industries/logistics), [Transportation](https://risingpoint.io/industries/transportation), [Automotive](https://risingpoint.io/industries/automotive), [Energy](https://risingpoint.io/industries/energy), [Retail and e-commerce](https://risingpoint.io/industries/retail), [Manufacturing](https://risingpoint.io/industries/manufacturing)
+
+## Company and trust
+- [Our story](https://risingpoint.io/company/story), [Leadership](https://risingpoint.io/company/team), [Clients](https://risingpoint.io/clients), [Case studies](https://risingpoint.io/case-studies), [Careers](https://risingpoint.io/careers)
+- [Security](https://risingpoint.io/security): security program aligned with SOC 2 Trust Services Criteria; controls aligned with GDPR, PDPA and PCI DSS practices.
+- [Free calculators and AI agent control tools](https://risingpoint.io/tools), [FAQ](https://risingpoint.io/faq), [Privacy](https://risingpoint.io/privacy), [Terms](https://risingpoint.io/terms)
+
+Languages: English (default), Spanish (/es), Dutch (/nl), German (/de).

@@ -1,323 +1,111 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-US">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RisingPoint.io | Enterprise AI Agent Builder, Fintech & Autonomous Systems</title>
-<meta name="description" content="AI-native platform delivering custom Enterprise Agent Builders, sub-2s Voice AI, Fintech infrastructure, and AI Governance across EU, GCC, APAC, and North America.">
-<meta name="keywords" content="Enterprise AI Agent Builder, Autonomous Voice AI, Model Context Protocol, Zero-Trust AI, Process Automation, Conversational Agentic AI, Fintech AI Platform, AI Governance">
-<link rel="canonical" href="https://risingpoint.io/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enterprise AI From Conversation to Action | RisingPoint</title>
+<meta name="description" content="Governed enterprise AI for regulated industries first: banking, insurance, healthcare and fintech. Agents, voice AI, automation and runtime controls.">
+<link rel="canonical" href="https://risingpoint.io/"><link rel="alternate" hreflang="en" href="https://risingpoint.io/"><link rel="alternate" hreflang="es" href="https://risingpoint.io/es/"><link rel="alternate" hreflang="nl" href="https://risingpoint.io/nl/"><link rel="alternate" hreflang="de" href="https://risingpoint.io/de/"><link rel="alternate" hreflang="x-default" href="https://risingpoint.io/"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="nl_NL"><meta property="og:locale:alternate" content="de_DE">
+
+<meta property="og:site_name" content="RisingPoint">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="RisingPoint.io">
-<meta property="og:title" content="RisingPoint.io | Enterprise AI Agent Builder, Fintech & Autonomous Systems">
-<meta property="og:description" content="AI-native platform delivering custom Enterprise Agent Builders, sub-2s Voice AI, Fintech infrastructure, and AI Governance across EU, GCC, APAC, and North America.">
 <meta property="og:url" content="https://risingpoint.io/">
+<meta property="og:title" content="Enterprise AI From Conversation to Action | RisingPoint">
+<meta property="og:description" content="Governed enterprise AI for regulated industries first: banking, insurance, healthcare and fintech. Agents, voice AI, automation and runtime controls.">
+<meta property="og:image" content="https://risingpoint.io/assets/og-default.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/styles.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://risingpoint.io/#organization", "name": "RisingPoint.io", "alternateName": "Rising Point Technologies", "url": "https://risingpoint.io/", "logo": "https://risingpoint.io/assets/img/logo-mark.svg", "slogan": "AI-Native Enterprise Infrastructure.", "description": "AI-Native Enterprise Infrastructure, Autonomous Agent Builders, Fintech Solutions, AI Governance Engines, Voice Systems, and Zero-Trust Workflow Orchestration.", "areaServed": ["European Union", "GCC", "Asia-Pacific", "North America"], "knowsAbout": ["Enterprise AI Agent Builder", "Conversational Agentic AI", "Autonomous Voice AI", "Fintech & Neo-Banking Platforms", "AI Debt Collections Engine", "DuitNow QR ISO 8583 Payment Gateway", "AI Governance & Drift Control", "Insurance Sales & Distribution Automation", "Model Context Protocol (MCP)"], "publishingPrinciples": "https://risingpoint.io/security", "contactPoint": {"@type": "ContactPoint", "email": "sales-solution@risingpoint.io", "contactType": "sales"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://risingpoint.io/#software-agent-builder", "name": "RisingPoint Enterprise AI Agent Builder & Governance Platform", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud-Agnostic, AWS, Azure, On-Premises, Sovereign Cloud", "description": "Enterprise Agent Builder, Conversational Agentic AI, sub-2s Autonomous Voice AI, full-stack Fintech engines and an AI Governance Engine with zero-trust security proxies.", "provider": {"@id": "https://risingpoint.io/#organization"}, "offers": {"@type": "Offer", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does RisingPoint’s Enterprise Agent Builder differ from standard LLM wrappers?", "acceptedAnswer": {"@type": "Answer", "text": "Standard wrappers simply forward prompts to public APIs. RisingPoint’s Enterprise Agent Builder provides a full production studio with visual drag-and-drop workflow canvases, Python/TypeScript code nodes, role-based guardrails, dynamic memory state management, and 45 pre-built Model Context Protocol (MCP) tool bindings. It enables agents to execute complex, multi-step actions inside enterprise software (SAP, Salesforce, Oracle, Core Banking) with total deterministic control."}}, {"@type": "Question", "name": "Why is RisingPoint replacing traditional BI tools like Power BI with Conversational Agentic AI?", "acceptedAnswer": {"@type": "Answer", "text": "Traditional BI tools require static dashboard maintenance, rigid data models, and manual report building. RisingPoint’s Conversational Agentic AI allows executives, operational staff, and clients to query backend data systems using plain natural language. Agents dynamically write schema-validated SQL queries, perform calculations, synthesize trend insights, and present visual summaries instantly — turning passive reports into active execution workflows."}}, {"@type": "Question", "name": "How does RisingPoint enforce AI Governance and regulatory compliance?", "acceptedAnswer": {"@type": "Answer", "text": "RisingPoint integrates an Enterprise AI Governance Engine directly into its core proxy layer. It continuously monitors model performance for drift, output toxicity, and hallucination rates. It automatically redacts PII and sensitive internal data within sub-5ms latency before prompts reach any LLM. Every decision, tool execution, and prompt log is cryptographically recorded in immutable audit stores for regulatory inspection across GDPR, PDPA, PCI DSS, and local banking guidelines."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://risingpoint.io/team#rajesh-melwani", "name": "Rajesh Melwani", "jobTitle": "Founder & Chief Executive Officer", "worksFor": {"@id": "https://risingpoint.io/#organization"}, "description": "MIT-trained technology innovator specializing in enterprise automation, Agent Builders, and production AI Governance.", "alumniOf": "Massachusetts Institute of Technology (MIT)"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://risingpoint.io/team#dr-tanushka-mansukhani", "name": "Dr. Tanushka Mansukhani", "jobTitle": "Insurtech & Healthcare Strategy Director", "worksFor": {"@id": "https://risingpoint.io/#organization"}, "description": "Medical leader and director guiding healthcare accounts strategy and intelligent delivery systems."}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://risingpoint.io/team#aparup-sengupta", "name": "Aparup Sengupta", "jobTitle": "Senior Advisor & Governance", "worksFor": {"@id": "https://risingpoint.io/#organization"}, "description": "Serial entrepreneur, Founder & Chairman of AAJ Global Group, former Executive Chairman & Global CEO of Startek & Minacs."}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://risingpoint.io/team#mohit-kumar", "name": "Mohit Kumar", "jobTitle": "Senior Advisor & Strategic Partnerships", "worksFor": {"@id": "https://risingpoint.io/#organization"}, "description": "Asia-Pacific leader across engineering, complex infrastructure, and environmental sustainability markets."}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://risingpoint.io/team#roshan-l", "name": "Roshan L.", "jobTitle": "Senior Director of AI & Data Architecture", "worksFor": {"@id": "https://risingpoint.io/#organization"}, "description": "Leads RisingPoint's AI engine, MLOps, and enterprise data ecosystems across generative AI and predictive analytics."}</script>
+<meta name="twitter:title" content="Enterprise AI From Conversation to Action | RisingPoint">
+<meta name="twitter:description" content="Governed enterprise AI for regulated industries first: banking, insurance, healthcare and fintech. Agents, voice AI, automation and runtime controls.">
+<meta name="twitter:image" content="https://risingpoint.io/assets/og-default.png">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preload" href="/assets/fonts/DMSans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "RisingPoint", "url": "https://risingpoint.io/", "logo": "https://risingpoint.io/assets/logo.png", "email": "sales-solution@risingpoint.io", "description": "Governed enterprise AI for regulated industries first: banking, insurance, healthcare and fintech. Agents, voice AI, automation and runtime controls.", "sameAs": ["https://www.linkedin.com/company/risingpoint/"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "RisingPoint", "url": "https://risingpoint.io/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Enterprise AI From Conversation to Action | RisingPoint", "description": "Governed enterprise AI for regulated industries first: banking, insurance, healthcare and fintech. Agents, voice AI, automation and runtime controls.", "url": "https://risingpoint.io/", "dateModified": "2026-11-30", "isPartOf": {"@type": "WebSite", "name": "RisingPoint", "url": "https://risingpoint.io/"}}</script>
 </head>
 <body>
-
-<header class="site-nav" id="site-nav">
-  <div class="nav-inner">
-    <a class="brand" href="index.html" aria-label="RisingPoint.io home">
-      <img src="assets/img/logo-mark.svg" alt="" width="34" height="34">
-      <span class="wordmark">Rising<em>Point</em></span>
-    </a>
-    <nav aria-label="Primary">
-      <ul class="nav-links">
-        <li class="has-dropdown">
-          <a class="nav-item" href="capabilities/intelligent-automation.html">Capabilities &amp; Products <svg class="car" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <div class="dropdown-menu"><a href="capabilities/intelligent-automation.html"><strong>Enterprise Agent Builder</strong><span>Visual drag-and-drop canvas to production API</span></a><a href="capabilities/bi-analytics.html"><strong>Conversational Agentic AI</strong><span>Natural-language data intelligence & voice</span></a><a href="capabilities/supply-chain-ai.html"><strong>Supply Chain & Procurement AI</strong><span>Autonomous SCM agents & ledger validation</span></a><a href="capabilities/ai-governance.html"><strong>AI Governance Engine</strong><span>Drift control, PII redaction & audit trails</span></a></div>
-        </li>
-        <li class="has-dropdown">
-          <a class="nav-item" href="industries/fintech-insurance.html">Industries <svg class="car" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <div class="dropdown-menu"><a href="industries/fintech-insurance.html"><strong>Fintech, Banking & Insurance</strong><span>Neo-banking, collections, DuitNow QR & underwriting</span></a><a href="industries/automotive.html"><strong>Automotive & OEM</strong><span>Dealer networks & demand analytics</span></a><a href="industries/fmcg-distribution.html"><strong>FMCG, Retail & Distribution</strong><span>Digital workers for inventory & routing</span></a><a href="industries/travel-retail-ai.html"><strong>Travel & Hospitality Retail</strong><span>Dynamic pricing & booking workers</span></a></div>
-        </li>
-        <li><a class="nav-item" href="security.html">Security &amp; Governance</a></li>
-        <li><a class="nav-item" href="case-studies.html">Case Studies</a></li>
-        <li><a class="nav-item" href="knowledge-hub.html">Knowledge Hub</a></li>
-        <li><a class="nav-item" href="team.html">Leadership</a></li>
-      </ul>
-    </nav>
-    <div class="nav-right">
-      <a class="btn btn-primary nav-cta" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Schedule AI Audit</a>
-      <button class="burger" aria-expanded="false"><span></span></button>
-    </div>
-  </div>
-</header>
-<div class="mobile-panel" id="mobile-panel">
-  <p class="m-group">Capabilities &amp; Products</p>
-  <a class="m-link" href="capabilities/intelligent-automation.html">Enterprise Agent Builder</a><a class="m-link" href="capabilities/bi-analytics.html">Conversational Agentic AI</a><a class="m-link" href="capabilities/supply-chain-ai.html">Supply Chain & Procurement AI</a><a class="m-link" href="capabilities/ai-governance.html">AI Governance Engine</a>
-  <p class="m-group">Industries</p>
-  <a class="m-link" href="industries/fintech-insurance.html">Fintech, Banking & Insurance</a><a class="m-link" href="industries/automotive.html">Automotive & OEM</a><a class="m-link" href="industries/fmcg-distribution.html">FMCG, Retail & Distribution</a><a class="m-link" href="industries/travel-retail-ai.html">Travel & Hospitality Retail</a>
-  <p class="m-group">Company &amp; Knowledge</p>
-  <a class="m-link" href="security.html">Security &amp; AI Governance</a>
-  <a class="m-link" href="case-studies.html">Case Studies &amp; ROI</a>
-  <a class="m-link" href="knowledge-hub.html">Knowledge Hub</a>
-  <a class="m-link" href="faq.html">Enterprise FAQs</a>
-  <a class="m-link" href="team.html">Leadership Team</a>
-  <a class="m-link" href="careers.html">30-Day Deployment &amp; Careers</a>
-  <a class="btn btn-primary" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Schedule AI Audit</a>
-</div>
-
-<section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-copy reveal in-view">
-      <span class="kicker"><span class="dot"></span>Enterprise Agent Builder&nbsp;&middot;&nbsp;Conversational AI&nbsp;&middot;&nbsp;Fintech Systems&nbsp;&middot;&nbsp;AI Governance.</span>
-      <h1 class="display">AI That Turns Into<br><span class="grad-text">Business Action.</span></h1>
-      <p class="lede">RisingPoint engineers autonomous agents that don&rsquo;t just answer &mdash; they execute: rescheduling payments, issuing policies, resolving disputes and closing tickets. One platform combining an Enterprise Agent Builder, sub-2s Conversational Voice AI, full-stack Fintech engines, and AI Governance &mdash; built for global leaders across financial services, insurance, retail, and infrastructure.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary btn-lg" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a>
-        <a class="btn btn-ghost btn-lg" href="capabilities/intelligent-automation.html">Explore Agent Builder Spec</a>
-      </div>
-      <div class="hero-note">
-        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 7"/></svg>Zero data retention</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 7"/></svg>EU &middot; GCC &middot; APAC &middot; North America</span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 7"/></svg>Sovereign &amp; air-gapped deployments</span>
-      </div>
-    </div>
-    <div class="hero-visual reveal" style="--d:150ms">
-      <div class="window">
-        <div class="win-chrome"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">RISINGPOINT PRODUCTION MESH &mdash; LIVE</span></div>
-        <div class="node-engine hero-mesh">
-<svg viewBox="0 0 760 420" role="img" aria-label="RisingPoint orchestration core streaming data to enterprise systems">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="rgba(0,230,153,.32)"/>
-      <stop offset="70%" stop-color="rgba(0,230,153,.05)"/>
-      <stop offset="100%" stop-color="transparent"/>
-    </radialGradient>
-    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M38 0H0V38" fill="none" stroke="rgba(255,255,255,.045)" stroke-width="1"/>
-    </pattern>
+    <symbol id="i-ne" viewBox="0 0 16 16"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-r" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-d" viewBox="0 0 16 16"><path d="M8 2v11M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z M14 3v4h4 M10 12h5 M10 16h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z M9 12l2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4" y="14" width="16" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 7h.01M8 17h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="6" cy="19" r="2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="9" r="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6 7v10M18 11c0 4-6 3-12 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 010-8 5 5 0 019.6-1A4 4 0 0117 18z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </defs>
-  <rect width="760" height="420" fill="url(#grid)"/>
-  <circle cx="380" cy="210" r="120" fill="url(#coreGlow)"/>
-  <path class="flow-path slow grayed" d="M120 84 Q240 130 366 200"/>
-  <path class="flow-path slow grayed" d="M640 84 Q520 130 394 200"/>
-  <path class="flow-path slow grayed" d="M118 338 Q250 280 372 224"/>
-  <path class="flow-path slow grayed" d="M642 338 Q510 280 388 224"/>
-  <path class="flow-path" d="M380 210 Q300 140 186 92"/>
-  <path class="flow-path slow" d="M380 210 Q460 140 574 92"/>
-  <path class="flow-path" d="M380 210 Q290 290 184 330"/>
-  <path class="flow-path slow" d="M380 210 Q470 290 576 330"/>
-  <circle r="3.2" fill="#00E699" opacity=".95"><animateMotion dur="3.0s" begin="0s" repeatCount="indefinite" path="M380 210 Q300 140 186 92"/></circle>
-  <circle r="3.2" fill="#00E699" opacity=".95"><animateMotion dur="3.6s" begin="1.1s" repeatCount="indefinite" path="M380 210 Q460 140 574 92"/></circle>
-  <circle r="3.2" fill="#00E699" opacity=".95"><animateMotion dur="3.3s" begin="0.55s" repeatCount="indefinite" path="M380 210 Q290 290 184 330"/></circle>
-  <circle r="3.2" fill="#00E699" opacity=".95"><animateMotion dur="3.9s" begin="1.7s" repeatCount="indefinite" path="M380 210 Q470 290 576 330"/></circle>
-  <circle r="2.4" fill="#8B5CF6" opacity=".95"><animateMotion dur="4.4s" begin="2.1s" repeatCount="indefinite" path="M380 210 Q300 140 186 92"/></circle>
-  <circle r="2.4" fill="#2563EB" opacity=".95"><animateMotion dur="4.8s" begin="0.8s" repeatCount="indefinite" path="M380 210 Q470 290 576 330"/></circle>
-  <g fill="#00E699"><circle cx="391.9" cy="204.2" r="5.1"/><circle cx="389.2" cy="219.6" r="6.6"/><circle cx="373.7" cy="221.7" r="8.2"/><circle cx="367.0" cy="207.6" r="5.1"/><circle cx="378.2" cy="196.9" r="6.6"/><circle cx="404.0" cy="218.7" r="3.7"/><circle cx="388.1" cy="234.2" r="4.6"/><circle cx="366.2" cy="231.4" r="5.5"/><circle cx="354.6" cy="212.5" r="3.7"/><circle cx="362.2" cy="191.7" r="4.6"/><circle cx="383.2" cy="184.7" r="5.5"/><circle cx="401.8" cy="196.7" r="3.7"/><circle cx="417.0" cy="217.4" r="1.8"/><circle cx="407.2" cy="236.2" r="2.5"/><circle cx="388.7" cy="246.7" r="3.3"/><circle cx="367.4" cy="245.6" r="1.8"/><circle cx="350.2" cy="233.2" r="2.5"/><circle cx="342.4" cy="213.4" r="3.3"/><circle cx="346.6" cy="192.5" r="1.8"/><circle cx="361.3" cy="177.2" r="2.5"/><circle cx="382.0" cy="172.3" r="3.3"/><circle cx="402.1" cy="179.4" r="1.8"/><circle cx="415.1" cy="196.2" r="2.5"/></g>
-  <text x="380" y="266" text-anchor="middle" font-family="var(--mono)" font-size="10" fill="#9AA7B4" letter-spacing="2">RISINGPOINT ORCHESTRATION CORE</text>
-  <g><rect x="51" y="69.0" width="128" height="34" rx="11" fill="rgba(10,16,26,.9)" stroke="rgba(255,255,255,.14)"/><text text-anchor="middle" y="90"><tspan x="115" dy="0" font-weight="700" font-size="13" fill="#FFFFFF">SAP</tspan></text></g>
-  <g><rect x="581" y="69.0" width="128" height="34" rx="11" fill="rgba(10,16,26,.9)" stroke="rgba(255,255,255,.14)"/><text text-anchor="middle" y="90"><tspan x="645" dy="0" font-weight="700" font-size="13" fill="#FFFFFF">Salesforce</tspan></text></g>
-  <g><rect x="48" y="323.0" width="128" height="34" rx="11" fill="rgba(10,16,26,.9)" stroke="rgba(255,255,255,.14)"/><text text-anchor="middle" y="344"><tspan x="112" dy="0" font-weight="700" font-size="13" fill="#FFFFFF">Oracle</tspan></text></g>
-  <g><rect x="584" y="323.0" width="128" height="34" rx="11" fill="rgba(10,16,26,.9)" stroke="rgba(255,255,255,.14)"/><text text-anchor="middle" y="344"><tspan x="648" dy="0" font-weight="700" font-size="13" fill="#FFFFFF">Snowflake</tspan></text></g>
-  <text x="296" y="158" font-family="var(--mono)" font-size="9" fill="#5E6B79" letter-spacing="1">Model Router</text><text x="468" y="158" font-family="var(--mono)" font-size="9" fill="#5E6B79" letter-spacing="1">Guardrails & Redaction</text><text x="288" y="272" font-family="var(--mono)" font-size="9" fill="#5E6B79" letter-spacing="1">State · Memory · Policy</text><text x="474" y="272" font-family="var(--mono)" font-size="9" fill="#5E6B79" letter-spacing="1">Tool & Write-Back Exec.</text>
-</svg>
-          <div class="hero-pills">
-            <span class="stat-pill">&#9679; LIVE &mdash; AI Governance proxy active</span>
-            <span class="stat-pill b">&lt;2s round-trip latency</span>
-          </div>
-        </div>
-      </div>
+</svg><section class="hero" id="top"><div class="bg"></div>
+  <!-- Drop looping footage at /assets/hero.mp4 (+ optional hero-poster.jpg). No code change needed. -->
+  <video id="herovid" data-src="/assets/hero.mp4" data-src-m="/assets/hero-mobile.mp4" data-poster="/assets/hero-poster.jpg" data-poster-m="/assets/hero-poster-mobile.jpg" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+  <header class="nav">
+    <a class="logo" href="/" aria-label="RisingPoint home"><img src="/assets/logo-white.png" alt="RisingPoint" width="150" height="30"></a>
+    <nav aria-label="Primary"><ul>
+      <li><a href="/platform">Platform</a></li>
+      <li class="dd"><a href="/platform#products" aria-haspopup="true">Products</a><div class="menu wide"><a href="/products/agent-builder">Enterprise Agent Builder Studio</a><a href="/products/tara">Tara Voice and Conversational AI</a><a href="/products/process-automation">Intelligent Process Automation</a><a href="/products/fintech">Fintech, Payments and Banking Infrastructure</a><a href="/products/risk-os">Risk OS for Banking and Insurance</a><a href="/products/insurance">Insurance Engagement and Workflow Automation</a><a href="/products/governance-engine">AI Governance Engine</a><a href="/products/procurement">Supply Chain and Procurement AI</a></div></li>
+      <li class="dd"><a href="/#industries" aria-haspopup="true">Industries</a><div class="menu wide"><a href="/industries/financial-services">Financial Services</a><a href="/industries/fintech-payments">Payments and Merchant Services</a><a href="/industries/banking">Banking</a><a href="/industries/insurance">Insurance</a><a href="/industries/healthcare">Healthcare</a><a href="/industries/logistics">Logistics</a><a href="/industries/transportation">Transportation</a><a href="/industries/automotive">Automotive</a><a href="/industries/energy">Energy</a><a href="/industries/manufacturing">Manufacturing</a><a href="/industries/retail">Retail and E-commerce</a><a href="/industries/global-enterprises">Global Enterprises</a></div></li>
+      <li><a href="/clients">Clients</a></li>
+      <li><a href="/tools">Tools</a></li>
+      <li class="dd"><a href="/company/story" aria-haspopup="true">Company</a><div class="menu"><a href="/company/story">Our story</a><a href="/company/team">Leadership</a><a href="/security">Security and trust</a><a href="/careers">Careers</a><a href="/case-studies">Case Studies</a><a href="/contact">Contact</a></div></li>
+      <li><a href="/faq">FAQ</a></li>
+    <li class="dd lang"><a href="/" aria-haspopup="true" aria-label="Language: English" lang="en"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#fff"/><rect y="0" width="38" height="2" fill="#B22234"/><rect y="4" width="38" height="2" fill="#B22234"/><rect y="8" width="38" height="2" fill="#B22234"/><rect y="12" width="38" height="2" fill="#B22234"/><rect y="16" width="38" height="2" fill="#B22234"/><rect y="20" width="38" height="2" fill="#B22234"/><rect y="24" width="38" height="2" fill="#B22234"/><rect width="17" height="14" fill="#3C3B6E"/><circle cx="2.5" cy="2.0" r=".9" fill="#fff"/><circle cx="5.9" cy="2.0" r=".9" fill="#fff"/><circle cx="9.3" cy="2.0" r=".9" fill="#fff"/><circle cx="12.7" cy="2.0" r=".9" fill="#fff"/><circle cx="16.1" cy="2.0" r=".9" fill="#fff"/><circle cx="4.2" cy="4.4" r=".9" fill="#fff"/><circle cx="7.6000000000000005" cy="4.4" r=".9" fill="#fff"/><circle cx="11.0" cy="4.4" r=".9" fill="#fff"/><circle cx="14.399999999999999" cy="4.4" r=".9" fill="#fff"/><circle cx="2.5" cy="6.8" r=".9" fill="#fff"/><circle cx="5.9" cy="6.8" r=".9" fill="#fff"/><circle cx="9.3" cy="6.8" r=".9" fill="#fff"/><circle cx="12.7" cy="6.8" r=".9" fill="#fff"/><circle cx="16.1" cy="6.8" r=".9" fill="#fff"/><circle cx="4.2" cy="9.2" r=".9" fill="#fff"/><circle cx="7.6000000000000005" cy="9.2" r=".9" fill="#fff"/><circle cx="11.0" cy="9.2" r=".9" fill="#fff"/><circle cx="14.399999999999999" cy="9.2" r=".9" fill="#fff"/><circle cx="2.5" cy="11.6" r=".9" fill="#fff"/><circle cx="5.9" cy="11.6" r=".9" fill="#fff"/><circle cx="9.3" cy="11.6" r=".9" fill="#fff"/><circle cx="12.7" cy="11.6" r=".9" fill="#fff"/><circle cx="16.1" cy="11.6" r=".9" fill="#fff"/></svg><span>EN</span></a><div class="menu"><a href="/" hreflang="en" lang="en" aria-current="true"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#fff"/><rect y="0" width="38" height="2" fill="#B22234"/><rect y="4" width="38" height="2" fill="#B22234"/><rect y="8" width="38" height="2" fill="#B22234"/><rect y="12" width="38" height="2" fill="#B22234"/><rect y="16" width="38" height="2" fill="#B22234"/><rect y="20" width="38" height="2" fill="#B22234"/><rect y="24" width="38" height="2" fill="#B22234"/><rect width="17" height="14" fill="#3C3B6E"/><circle cx="2.5" cy="2.0" r=".9" fill="#fff"/><circle cx="5.9" cy="2.0" r=".9" fill="#fff"/><circle cx="9.3" cy="2.0" r=".9" fill="#fff"/><circle cx="12.7" cy="2.0" r=".9" fill="#fff"/><circle cx="16.1" cy="2.0" r=".9" fill="#fff"/><circle cx="4.2" cy="4.4" r=".9" fill="#fff"/><circle cx="7.6000000000000005" cy="4.4" r=".9" fill="#fff"/><circle cx="11.0" cy="4.4" r=".9" fill="#fff"/><circle cx="14.399999999999999" cy="4.4" r=".9" fill="#fff"/><circle cx="2.5" cy="6.8" r=".9" fill="#fff"/><circle cx="5.9" cy="6.8" r=".9" fill="#fff"/><circle cx="9.3" cy="6.8" r=".9" fill="#fff"/><circle cx="12.7" cy="6.8" r=".9" fill="#fff"/><circle cx="16.1" cy="6.8" r=".9" fill="#fff"/><circle cx="4.2" cy="9.2" r=".9" fill="#fff"/><circle cx="7.6000000000000005" cy="9.2" r=".9" fill="#fff"/><circle cx="11.0" cy="9.2" r=".9" fill="#fff"/><circle cx="14.399999999999999" cy="9.2" r=".9" fill="#fff"/><circle cx="2.5" cy="11.6" r=".9" fill="#fff"/><circle cx="5.9" cy="11.6" r=".9" fill="#fff"/><circle cx="9.3" cy="11.6" r=".9" fill="#fff"/><circle cx="12.7" cy="11.6" r=".9" fill="#fff"/><circle cx="16.1" cy="11.6" r=".9" fill="#fff"/></svg><span>English</span></a><a href="/es/" hreflang="es" lang="es"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#AA151B"/><rect y="6.5" width="38" height="13" fill="#F1BF00"/></svg><span>Español</span></a><a href="/nl/" hreflang="nl" lang="nl"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#fff"/><rect width="38" height="8.7" fill="#AE1C28"/><rect y="17.3" width="38" height="8.7" fill="#21468B"/></svg><span>Nederlands</span></a><a href="/de/" hreflang="de" lang="de"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#FFCE00"/><rect width="38" height="8.7" fill="#000"/><rect y="8.7" width="38" height="8.7" fill="#DD0000"/></svg><span>Deutsch</span></a></div></li></ul></nav>
+    <a class="btn light" href="/contact">Tell us more <svg aria-hidden="true"><use href="#i-ne"/></svg></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mnav">Menu</button>
+    <div class="mnav" id="mnav"><h6>Platform</h6><a href="/platform">Platform</a><h6>Products</h6><a href="/products/agent-builder">Enterprise Agent Builder Studio</a><a href="/products/tara">Tara Voice and Conversational AI</a><a href="/products/process-automation">Intelligent Process Automation</a><a href="/products/fintech">Fintech, Payments and Banking Infrastructure</a><a href="/products/risk-os">Risk OS for Banking and Insurance</a><a href="/products/insurance">Insurance Engagement and Workflow Automation</a><a href="/products/governance-engine">AI Governance Engine</a><a href="/products/procurement">Supply Chain and Procurement AI</a><h6>Industries</h6><a href="/industries/financial-services">Financial Services</a><a href="/industries/fintech-payments">Payments and Merchant Services</a><a href="/industries/banking">Banking</a><a href="/industries/insurance">Insurance</a><a href="/industries/healthcare">Healthcare</a><a href="/industries/logistics">Logistics</a><a href="/industries/transportation">Transportation</a><a href="/industries/automotive">Automotive</a><a href="/industries/energy">Energy</a><a href="/industries/manufacturing">Manufacturing</a><a href="/industries/retail">Retail and E-commerce</a><a href="/industries/global-enterprises">Global Enterprises</a><h6>Company</h6><a href="/clients">Clients</a><a href="/tools">Free tools</a><a href="/company/story">Our story</a><a href="/company/team">Leadership</a><a href="/security">Security and trust</a><a href="/careers">Careers</a><a href="/case-studies">Case Studies</a><a href="/contact">Contact</a><a href="/faq">FAQ</a><a href="/contact"><b>Tell us more</b></a><h6>Language</h6><a href="/" hreflang="en" lang="en" aria-current="true"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#fff"/><rect y="0" width="38" height="2" fill="#B22234"/><rect y="4" width="38" height="2" fill="#B22234"/><rect y="8" width="38" height="2" fill="#B22234"/><rect y="12" width="38" height="2" fill="#B22234"/><rect y="16" width="38" height="2" fill="#B22234"/><rect y="20" width="38" height="2" fill="#B22234"/><rect y="24" width="38" height="2" fill="#B22234"/><rect width="17" height="14" fill="#3C3B6E"/><circle cx="2.5" cy="2.0" r=".9" fill="#fff"/><circle cx="5.9" cy="2.0" r=".9" fill="#fff"/><circle cx="9.3" cy="2.0" r=".9" fill="#fff"/><circle cx="12.7" cy="2.0" r=".9" fill="#fff"/><circle cx="16.1" cy="2.0" r=".9" fill="#fff"/><circle cx="4.2" cy="4.4" r=".9" fill="#fff"/><circle cx="7.6000000000000005" cy="4.4" r=".9" fill="#fff"/><circle cx="11.0" cy="4.4" r=".9" fill="#fff"/><circle cx="14.399999999999999" cy="4.4" r=".9" fill="#fff"/><circle cx="2.5" cy="6.8" r=".9" fill="#fff"/><circle cx="5.9" cy="6.8" r=".9" fill="#fff"/><circle cx="9.3" cy="6.8" r=".9" fill="#fff"/><circle cx="12.7" cy="6.8" r=".9" fill="#fff"/><circle cx="16.1" cy="6.8" r=".9" fill="#fff"/><circle cx="4.2" cy="9.2" r=".9" fill="#fff"/><circle cx="7.6000000000000005" cy="9.2" r=".9" fill="#fff"/><circle cx="11.0" cy="9.2" r=".9" fill="#fff"/><circle cx="14.399999999999999" cy="9.2" r=".9" fill="#fff"/><circle cx="2.5" cy="11.6" r=".9" fill="#fff"/><circle cx="5.9" cy="11.6" r=".9" fill="#fff"/><circle cx="9.3" cy="11.6" r=".9" fill="#fff"/><circle cx="12.7" cy="11.6" r=".9" fill="#fff"/><circle cx="16.1" cy="11.6" r=".9" fill="#fff"/></svg><span>English</span></a><a href="/es/" hreflang="es" lang="es"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#AA151B"/><rect y="6.5" width="38" height="13" fill="#F1BF00"/></svg><span>Español</span></a><a href="/nl/" hreflang="nl" lang="nl"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#fff"/><rect width="38" height="8.7" fill="#AE1C28"/><rect y="17.3" width="38" height="8.7" fill="#21468B"/></svg><span>Nederlands</span></a><a href="/de/" hreflang="de" lang="de"><svg class="fl" viewBox="0 0 38 26" width="26" height="18" aria-hidden="true" focusable="false"><rect width="38" height="26" fill="#FFCE00"/><rect width="38" height="8.7" fill="#000"/><rect y="8.7" width="38" height="8.7" fill="#DD0000"/></svg><span>Deutsch</span></a></div>
+  </header>
+  <div class="hero-in"><h1 class="rv">Enterprise AI That Moves From Conversation to Action</h1>
+  <p class="rv" style="--d:.1s">RisingPoint builds governed enterprise AI for regulated industries first: banking, insurance, healthcare and fintech. We then bring the same agents, automation and controls to automotive, logistics, retail and global enterprises.</p>
+  <div class="acts rv" style="--d:.2s"><a class="btn light" href="/contact">Tell us about your bottleneck <svg aria-hidden="true"><use href="#i-ne"/></svg></a><a class="btn ghost" href="/platform#products">Explore our products</a></div></div></section><main><section class="trust"><div class="wrap"><div class="lab">Trusted by teams at</div></div>
+    <div class="lm" id="lm"><div class="track"><div class="lg"><img src="/assets/clients/liberty-insurance.png" alt="Liberty Insurance" loading="lazy"></div><div class="lg"><img src="/assets/clients/boost.png" alt="Boost" loading="lazy"></div><div class="lg"><img src="/assets/clients/axiata.png" alt="Axiata" loading="lazy"></div><div class="lg"><img src="/assets/clients/kurnia.png" alt="Kurnia Insurans" loading="lazy"></div><div class="lg"><img src="/assets/clients/edgepoint.png" alt="Edgepoint Infrastructure" loading="lazy"></div><div class="lg"><img src="/assets/clients/xtralife.png" alt="xtralife" loading="lazy"></div><div class="lg"><img src="/assets/clients/valiram.png" alt="Valiram Group" loading="lazy"></div><div class="lg"><img src="/assets/clients/pmc.png" alt="PMC" loading="lazy"></div><div class="lg"><img src="/assets/clients/mabc.png" alt="MABC" loading="lazy"></div><div class="lg"><img src="/assets/clients/conscious-code.png" alt="The Conscious Code" loading="lazy"></div><div class="lg"><img src="/assets/clients/liberty-insurance.png" alt="Liberty Insurance" loading="lazy"></div><div class="lg"><img src="/assets/clients/boost.png" alt="Boost" loading="lazy"></div><div class="lg"><img src="/assets/clients/axiata.png" alt="Axiata" loading="lazy"></div><div class="lg"><img src="/assets/clients/kurnia.png" alt="Kurnia Insurans" loading="lazy"></div><div class="lg"><img src="/assets/clients/edgepoint.png" alt="Edgepoint Infrastructure" loading="lazy"></div><div class="lg"><img src="/assets/clients/xtralife.png" alt="xtralife" loading="lazy"></div><div class="lg"><img src="/assets/clients/valiram.png" alt="Valiram Group" loading="lazy"></div><div class="lg"><img src="/assets/clients/pmc.png" alt="PMC" loading="lazy"></div><div class="lg"><img src="/assets/clients/mabc.png" alt="MABC" loading="lazy"></div><div class="lg"><img src="/assets/clients/conscious-code.png" alt="The Conscious Code" loading="lazy"></div></div></div>
+    <button class="pause" onclick="var t=document.querySelector('#lm .track');var p=t.style.animationPlayState==='paused';t.style.animationPlayState=p?'running':'paused';this.textContent=p?'Pause logo scroll':'Play logo scroll'">Pause logo scroll</button>
+    <div class="wrap"><div class="proof"><div class="pb"><img src="/assets/badges/goodfirms-top-emerging-2026.png" alt="GoodFirms Top Emerging Companies 2026" width="80" height="84"><span><b>Top Emerging Companies 2026</b><span class="st" aria-hidden="true">★★★★★</span> 5.0 from verified reviews</span></div><a class="pb" href="/security"><img src="/assets/badges/gdpr.png" alt="" width="84" height="74"><span><b>GDPR-aligned</b>privacy controls</span></a><a class="pb dk" href="/security"><span><b>AES-256 · TLS 1.3</b>Cryptographic encryption (AES-256 / TLS 1.3), sub-5ms security proxies, strict PII redaction, and global data sovereignty alignment across GDPR, PDPA and PCI DSS practices.</span></a></div></div></section><section class="full"><div class="wrap"><div class="sec-head"><h2 class="rv">Conversation is where it starts.<span class="l2">Outcomes are where we deliver.</span></h2>
+    <p class="rv">RisingPoint builds the AI that finishes the job. Each product line solves a distinct problem: Tara™ handles voice and conversational AI across channels, the Enterprise Agent Builder Studio creates multi-step agents, Intelligent Process Automation runs complex back-office workflows, and our fintech infrastructure powers payments and onboarding. The AI Governance Engine and Risk OS keep every consequential action inside your rules, with people deciding what matters.</p></div></div></section><section class="full" style="padding-top:0"><div class="wrap"><div class="cards3"><a class="card" href="/products/agent-builder"><div class="ci"><svg aria-hidden="true"><use href="#i-cpu"/></svg></div><h3>Enterprise Agent Builder Studio</h3><p>Design, simulate and connect enterprise AI agents to workflows and approved tools.</p><span class="more">Learn more <svg aria-hidden="true"><use href="#i-r"/></svg></span></a><a class="card" href="/products/tara"><div class="ci"><svg aria-hidden="true"><use href="#i-pulse"/></svg></div><h3>Tara™ Voice and Conversational AI</h3><p>Voice, chat and messaging with persistent context, governed knowledge and human escalation.</p><span class="more">Learn more <svg aria-hidden="true"><use href="#i-r"/></svg></span></a><a class="card" href="/products/process-automation"><div class="ci"><svg aria-hidden="true"><use href="#i-branch"/></svg></div><h3>Intelligent Process Automation</h3><p>Automation for any workflow your business runs: reconciliation, purchase-to-pay, onboarding and eKYC, built around outcomes you can measure.</p><span class="more">Learn more <svg aria-hidden="true"><use href="#i-r"/></svg></span></a><a class="card" href="/products/fintech"><div class="ci"><svg aria-hidden="true"><use href="#i-plug"/></svg></div><h3>Fintech, Payments and Banking Infrastructure</h3><p>Digital banking, payment rails, settlement, onboarding, collections and risk workflows.</p><span class="more">Learn more <svg aria-hidden="true"><use href="#i-r"/></svg></span></a><a class="card" href="/products/risk-os"><div class="ci"><svg aria-hidden="true"><use href="#i-bolt"/></svg></div><h3>Risk OS for Banking and Insurance</h3><p>Evidence-led risk analysis and human-approved decisions across credit, treasury and insurance.</p><span class="more">Learn more <svg aria-hidden="true"><use href="#i-r"/></svg></span></a><a class="card" href="/products/governance-engine"><div class="ci"><svg aria-hidden="true"><use href="#i-lock"/></svg></div><h3>AI Governance Engine</h3><p>A deterministic runtime policy gate that checks proposed AI actions before they reach your systems.</p><span class="more">Learn more <svg aria-hidden="true"><use href="#i-r"/></svg></span></a></div></div></section><section class="full dark" id="consoles"><div class="wrap"><div class="sec-head"><h2 class="rv">See how it works<span class="l2">Three consoles, one governed workflow</span></h2><p class="rv">Interactive illustrations built with synthetic data. Click a row, a stage or a button.</p></div>
+    <div data-tabs><div class="tabs" role="tablist"><button role="tab" aria-selected="true">Governance Engine</button><button role="tab" aria-selected="false">Merchant onboarding</button><button role="tab" aria-selected="false">Risk OS</button></div>
+    <div role="tabpanel"><div class="dash" data-dash="gov"></div></div><div role="tabpanel" hidden><div class="dash" data-dash="onboard"></div></div><div role="tabpanel" hidden><div class="dash" data-dash="risk"></div></div></div>
+    <p class="cap">Illustrative demonstration. All names, counts and records are synthetic.</p></div></section><section class="full dark"><div class="wrap"><div class="sec-head"><h2 class="rv">How enterprise action works<span class="l2">Controls depend on the product and deployment</span></h2></div>
+    <div class="col3"><div><small>INPUT</small><h3>Conversation and records</h3><p>Voice, messaging, documents, tickets, ERP and CRM records.</p></div>
+    <div><small>ORCHESTRATION</small><h3>Context and controls</h3><p>Agent state, approved knowledge, routing, workflow tools and controls.</p></div>
+    <div><small>ACTION</small><h3>An authorized outcome</h3><p>A completed request, approved update, resolved case or documented human handoff.</p></div></div></div></section><section class="full"><div class="wrap"><div class="sec-head"><h2 class="rv">AI proposes.<span class="l2">Rules decide.</span></h2>
+    <p class="rv">The AI Governance Engine checks every action an agent proposes against your rules before it reaches a system of record. It is deterministic, not another model.</p></div>
+    <ul class="checks" style="--c:#12303A;margin-top:34px"><li style="background:var(--card);border-color:var(--line);color:var(--deep)">Scope</li><li style="background:var(--card);border-color:var(--line);color:var(--deep)">Idempotency</li><li style="background:var(--card);border-color:var(--line);color:var(--deep)">Cost, rate and caps</li><li style="background:var(--card);border-color:var(--line);color:var(--deep)">Reversibility</li><li style="background:var(--card);border-color:var(--line);color:var(--deep)">Cascade radius</li><li style="background:var(--card);border-color:var(--line);color:var(--deep)">Semantic effect</li><li style="background:var(--card);border-color:var(--line);color:var(--deep)">Authority</li></ul>
+    <div class="verd"><span class="p">PASS</span><span class="h">HELD for human approval</span><span class="b">BLOCK</span></div>
+    <p style="text-align:center;margin-top:34px"><a class="btn dark" href="/products/governance-engine">See the Governance Engine <svg aria-hidden="true"><use href="#i-ne"/></svg></a></p></div></section><section class="sec ind" id="industries" style="background:#fff"><div class="wrap"><div class="sec-head"><h2 class="rv">Where we work<span class="l2">Regulated and operations-heavy sectors</span></h2></div>
+    <div class="grid2"><a class="icard rv" href="/industries/banking"><div class="art"><img src="/assets/ill-banking.svg" alt="" width="520" height="300"></div><div class="tx"><h3>Banking</h3><p>Credit, treasury and servicing with human-approved decisions.</p><span class="more">Explore <svg aria-hidden="true"><use href="#i-r"/></svg></span></div></a><a class="icard rv" href="/industries/healthcare"><div class="art"><img src="/assets/ill-healthcare.svg" alt="" width="520" height="300"></div><div class="tx"><h3>Healthcare</h3><p>Patient access and administrative workflows within safe boundaries.</p><span class="more">Explore <svg aria-hidden="true"><use href="#i-r"/></svg></span></div></a><a class="icard rv" href="/industries/logistics"><div class="art"><img src="/assets/ill-erp.svg" alt="" width="520" height="300"></div><div class="tx"><h3>Logistics</h3><p>Bookings, inventory exceptions and invoice matching.</p><span class="more">Explore <svg aria-hidden="true"><use href="#i-r"/></svg></span></div></a><a class="icard rv" href="/industries/retail"><div class="art"><img src="/assets/ill-crm.svg" alt="" width="520" height="300"></div><div class="tx"><h3>Retail and E-commerce</h3><p>Customer support, orders and operational systems.</p><span class="more">Explore <svg aria-hidden="true"><use href="#i-r"/></svg></span></div></a></div><div class="sec-link" style="justify-content:center;margin-top:30px"><a href="/industries/financial-services">Financial Services</a><a href="/industries/fintech-payments">Payments and Merchant Services</a><a href="/industries/insurance">Insurance</a><a href="/industries/transportation">Transportation</a><a href="/industries/automotive">Automotive</a><a href="/industries/energy">Energy</a><a href="/industries/manufacturing">Manufacturing</a><a href="/industries/global-enterprises">Global Enterprises</a></div></div></section><section class="full"><div class="wrap"><div class="sec-head"><h2 class="rv">What clients say</h2></div><div class="qgrid"><figure class="qc rv"><blockquote>“Working with RisingPoint has been a game-changer for our business. Their agentic AI &amp; automation solutions have streamlined our processes, reduced costs, and elevated our customer satisfaction. The highly skilled workforce behind these innovations ensures top-notch quality. We’re proud to call them our trusted partner.”</blockquote><figcaption><img src="/assets/clients/sharan-valiram.jpg" alt="" width="52" height="52" loading="lazy"><span><b>Sharan Valiram</b>Executive Director, Valiram Group of Companies</span></figcaption></figure><figure class="qc rv"><blockquote>“The impact of RisingPoint’s Conversational Intelligence (Chat Assist) is profound. They’ve transformed the way we engage with our customers and operate our business, driving growth and success. We’re excited to continue this journey of innovation together.”</blockquote><figcaption><img src="/assets/clients/matthew-barsing.jpg" alt="" width="52" height="52" loading="lazy"><span><b>Matthew Barsing</b>Australia Business Council</span></figcaption></figure><figure class="qc rv"><blockquote>“They handled our data input needs for custom AI Agents with impressive speed and accuracy, consistently delivering reliable results. We needed 24/7 support throughout our campaign, and their team went above and beyond — always quick to respond and incredibly helpful.”</blockquote><figcaption><img src="/assets/clients/hugh-koh.jpg" alt="" width="52" height="52" loading="lazy"><span><b>Hugh Koh</b>Chief Vision Officer, PMC</span></figcaption></figure><figure class="qc rv"><blockquote>“RisingPoint has been a trusted technology partner in helping us build, transform and scale our critical digital platforms.”</blockquote><figcaption><img src="/assets/clients/ankur-jakhwal.jpg" alt="" width="52" height="52" loading="lazy"><span><b>Ankur Jakhwal</b>CEO, Boost Connect</span></figcaption></figure></div><p style="text-align:center;margin-top:26px"><a class="btn outline" href="/clients">Read the full Boost Connect statement</a></p></div></section><section class="full" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2 class="rv">Built around your environment</h2>
+    <p class="rv">Solutions integrate with your existing enterprise platforms and can be deployed in customer-controlled cloud environments. Architecture, integrations, data residency and security commitments are confirmed during solution design.</p>
+    <a class="btn outline" href="/security">Security and trust</a></div></div></section><section class="cta"><div class="wrap"><div class="box rv"><h2>Want to see it?<span class="l2">Bring us your riskiest agent workflow.</span></h2><p>Tell us the process, the systems and the approvals. We will tell you honestly whether RisingPoint fits.</p>
+    <a class="btn light" href="/contact">Tell us about your bottleneck <svg aria-hidden="true"><use href="#i-ne"/></svg></a></div></div></section></main>
+<footer id="footer"><div class="wrap">
+    <div class="fcols">
+      <div><a class="logo" href="/"><img src="/assets/logo.png" alt="RisingPoint" width="160" height="44"></a>
+      <p><a href="https://risingpoint.io">https://risingpoint.io</a></p>
+      <p><a href="mailto:sales-solution@risingpoint.io">sales-solution@risingpoint.io</a></p></div>
+      <div><h6>Products</h6><ul><li><a href="/products/agent-builder">Enterprise Agent Builder Studio</a></li><li><a href="/products/tara">Tara Voice and Conversational AI</a></li><li><a href="/products/process-automation">Intelligent Process Automation</a></li><li><a href="/products/fintech">Fintech, Payments and Banking Infrastructure</a></li><li><a href="/products/risk-os">Risk OS for Banking and Insurance</a></li><li><a href="/products/insurance">Insurance Engagement and Workflow Automation</a></li><li><a href="/products/governance-engine">AI Governance Engine</a></li><li><a href="/products/procurement">Supply Chain and Procurement AI</a></li></ul></div>
+      <div><h6>Industries</h6><ul><li><a href="/industries/financial-services">Financial Services</a></li><li><a href="/industries/fintech-payments">Payments and Merchant Services</a></li><li><a href="/industries/banking">Banking</a></li><li><a href="/industries/insurance">Insurance</a></li><li><a href="/industries/healthcare">Healthcare</a></li><li><a href="/industries/logistics">Logistics</a></li><li><a href="/industries/transportation">Transportation</a></li><li><a href="/industries/automotive">Automotive</a></li><li><a href="/industries/energy">Energy</a></li></ul></div>
+      <div><h6>Company</h6><ul><li><a href="/platform">Platform</a></li><li><a href="/company/story">Our story</a></li><li><a href="/company/team">Leadership</a></li><li><a href="/clients">Clients</a></li><li><a href="/tools">Free tools</a></li><li><a href="/faq">FAQ</a></li><li><a href="/careers">Careers</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div><h6>Trust and legal</h6><ul><li><a href="/security">Security and trust</a></li><li><a href="/privacy">Privacy and cookies</a></li><li><a href="/terms">Terms and disclaimer</a></li><li><a href="#" data-open-consent>Cookie preferences</a></li></ul></div>
     </div>
+    <div class="fbot"><span>© 2026 RisingPoint. All rights reserved.</span><nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a></nav></div>
+  </div></footer>
+  <div id="consent" role="dialog" aria-label="Cookie preferences" hidden>
+    <p>We use essential cookies to run this site. Optional analytics cookies are only set if you accept. See our <a href="/privacy#cookies">Privacy and cookie policy</a>.</p>
+    <div class="a"><button class="pri" data-consent="all">Accept all</button><button data-consent="essential">Essential only</button></div>
   </div>
-</section>
-
-<section class="section-tight">
-  <div class="container">
-    <div class="metrics-grid">
-      <div class="metric-card glass reveal">
-  <div class="metric-value" data-count="2.0" data-prefix="&lt;" data-suffix="s">&lt;</div>
-  <div class="metric-label">End-to-End Voice &amp; Conversational Latency</div>
-  <div class="metric-sub">PSTN / SIP / WebRTC real-time voice stack</div>
+<button id="tara-fab" class="tara-fab" aria-haspopup="dialog" aria-controls="tara-panel"><span class="dot"></span>Ask Tara</button>
+<div id="tara-panel" class="tara-panel" role="dialog" aria-label="Ask Tara" hidden>
+  <div class="th"><b>Tara</b><span>RisingPoint AI assistant</span><button id="tara-x" aria-label="Close">×</button></div>
+  <div id="tara-log" class="tlog" aria-live="polite"></div>
+  <div class="tq" id="tara-chips"></div>
+  <form id="tara-form" class="tf"><input id="tara-in" placeholder="Ask about RisingPoint…" aria-label="Your question" autocomplete="off"><button type="button" id="tara-mic" aria-label="Speak" title="Speak">🎤</button><button type="submit" class="go">Send</button></form>
+  <label class="tv"><input type="checkbox" id="tara-voice"> Speak answers aloud</label>
+  <p class="tn">I'm an AI assistant giving approved answers; nothing you type is stored or sent. For a live demo in your industry, <a href="/contact">write to us</a>.</p>
 </div>
-      <div class="metric-card glass reveal" style="--d:80ms">
-  <div class="metric-value" data-count="98.2" data-suffix="%"></div>
-  <div class="metric-label">Automated Workflow Execution Accuracy</div>
-  <div class="metric-sub">Multi-LLM verification &amp; reconciliation loop</div>
-</div>
-      <div class="metric-card glass reveal" style="--d:160ms">
-  <div class="metric-value" data-count="99.9" data-suffix="%"></div>
-  <div class="metric-label">Platform SLA Uptime Availability</div>
-  <div class="metric-sub">Managed cloud, sovereign &amp; air-gapped estates</div>
-</div>
-      <div class="metric-card glass reveal" style="--d:240ms">
-  <div class="metric-value is-text" >AES-256 / TLS 1.3</div>
-  <div class="metric-label">Zero-Trust Cryptographic Standard</div>
-  <div class="metric-sub">Sub-5ms security proxy on every request</div>
-</div>
-    </div>
-  </div>
-</section>
-
-<section class="section-tight">
-  <div class="container">
-    <div class="glass answer-block reveal">
-      <span class="panel-label">Direct Answer</span>
-      <p>RisingPoint.io is an AI-native technology enterprise that engineers custom Agentic Ecosystems, sub-2s Autonomous Voice AI, full-stack Fintech platforms, and AI Governance frameworks. Built for high-scale enterprise and mid-market organizations across the EU, GCC, APAC, and North America, RisingPoint replaces static BI dashboards and legacy software with self-correcting autonomous agents secured by sub-5ms zero-trust proxies and 99.9% uptime SLAs.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section-tight">
-  <div class="container center" style="margin-bottom:1.4rem">
-    <p style="font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#6B7684">Trusted by global enterprise &amp; commercial leaders (EU, GCC, APAC &amp; North America)</p>
-  </div>
-  <div class="container"><div class="logo-grid reveal"><span class="logo-cell">Liberty Insurance</span><span class="logo-cell">xtralife</span><span class="logo-cell">COACH</span><span class="logo-cell">PMC</span><span class="logo-cell">Kurnia Insurans</span><span class="logo-cell">Boost</span><span class="logo-cell">Edgepoint Infrastructure</span><span class="logo-cell">Axiata</span><span class="logo-cell">Valiram Group (Tumi &amp; Coach)</span><span class="logo-cell">Australia Business Council (ABC)</span></div></div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <span class="eyebrow">Client Executive Testimonials</span>
-    <div class="cards-grid" style="margin-top:2.4rem"><figure class="quote-card glass reveal"><span class="tag">Luxury Retail &amp; Omnichannel</span><blockquote>Rising Point&rsquo;s expertise has been a game-changer for our operations. Their AI Agents have empowered us to achieve unprecedented efficiency and innovation. They represent a trusted partnership &mdash; going beyond conventional vendor expectations.</blockquote><cite><b>&mdash; Sharan Valiram</b><span>Executive Director, Valiram Group (Tumi &amp; Victoria&rsquo;s Secret)</span></cite></figure><figure class="quote-card glass reveal"><span class="tag">Brand Execution &amp; AI Operations</span><blockquote>They handled our data input needs for custom AI Agents with impressive speed and accuracy, consistently delivering reliable results. We needed 24/7 support throughout our campaign, and their team went above and beyond &mdash; always quick to respond and incredibly helpful.</blockquote><cite><b>&mdash; Hugh Koh</b><span>Chief Vision Officer, PMC</span></cite></figure><figure class="quote-card glass reveal"><span class="tag">Bilateral Trade &amp; Commercial Expansion</span><blockquote>The impact of RisingPoint&rsquo;s Conversational Intelligence (Chat Assist) is profound. They&rsquo;ve transformed the way we engage with our customers and operate our business, driving growth and success. We&rsquo;re excited to continue this journey of innovation together.</blockquote><cite><b>&mdash; Matthew Barsing</b><span>Vice Chairman, Australia Business Council / MABC</span></cite></figure><figure class="quote-card glass reveal"><span class="tag">Digital Banking &amp; Payment Infrastructure</span><blockquote>RisingPoint has been a trusted technology partner in helping us build, transform and scale our critical digital platforms. Their work has included building our settlement platform, integrating key payment rails including PayNet RPP for DuitNow QR Payments, and supporting our AI-powered Merchant Onboarding Platform. What sets RisingPoint apart is their focus on outcomes, not simply technology &mdash; they are responsive, pragmatic and committed to delivering practical solutions that create real value.</blockquote><cite><b>&mdash; Ankur Jakhwal</b><span>CEO, Boost Connect (Large Digital Bank &amp; Wallet)</span></cite></figure></div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0">
-  <div class="container">
-    <div class="center">
-      <span class="eyebrow" style="--d:0ms">Operating Thesis</span>
-      <h2 class="section-title reveal">Every deployment executes the same loop.</h2>
-      <p class="lede reveal">Unstructured enterprise inputs enter a governed orchestration layer. Verified, logged actions leave it. That loop is the entire platform.</p>
-    </div>
-    <div class="glass thesis reveal" style="margin-top:2.8rem;padding:1.6rem">
-      <div class="thesis-row t-head"><span>Input Data</span><span>Orchestration Layer</span><span>Completed Action</span></div>
-      <div class="thesis-row"><span>Voice &amp; Telephony</span><span class="mid">Model Router (Multi-LLM)</span><span>Payment Rescheduled</span></div><div class="thesis-row"><span>Documents &amp; Email</span><span class="mid">Guardrails &amp; PII Redaction</span><span>Policy Issued &amp; Logged</span></div><div class="thesis-row"><span>ERP / CRM / Core Banking</span><span class="mid">State, Memory &amp; Policy</span><span>Dispute Resolved</span></div><div class="thesis-row"><span>Tickets &amp; Chat</span><span class="mid">Tool &amp; Write-Back Exec.</span><span>Case Closed &amp; Audited</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0">
-  <div class="container">
-    <span class="eyebrow">Strategic Product &amp; Capability Matrix</span>
-    <h2 class="section-title reveal">Four production systems. One platform.</h2>
-    <div class="cards-grid" style="margin-top:2.4rem"><a class="cap-card glass reveal" href="capabilities/intelligent-automation.html"><span class="icn "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></span><h3>Enterprise Agent Builder Studio</h3><p>Drag-and-drop visual workflow canvas combined with code-native Python/TypeScript development. Build, simulate, and deploy multi-turn autonomous agent networks with custom tool bindings and dynamic memory state.</p><span class="card-link">Explore module</span></a><a class="cap-card glass reveal" href="industries/fintech-insurance.html"><span class="icn blue"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></span><h3>Full-Stack Fintech &amp; Payment Platform</h3><p>Modular digital banking engines, AI-powered collections, real-time fraud scoring, DuitNow QR / PayNet RPP ISO 8583 gateways, and dynamic KYC/KYB onboarding.</p><span class="card-link">Explore module</span></a><a class="cap-card glass reveal" href="capabilities/bi-analytics.html"><span class="icn violet"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h7"/></svg></span><h3>Conversational Agentic AI &amp; AI Governance</h3><p>Interactive chat intelligence that replaces legacy BI dashboards with natural language data querying, supported by real-time model drift detection, PII redaction, and compliance auditing.</p><span class="card-link">Explore module</span></a><a class="cap-card glass reveal" href="industries/fintech-insurance.html"><span class="icn "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>Insurance Sales &amp; Distribution Workflows</h3><p>Autonomous end-to-end agentic pipelines handling lead intake, dynamic quote generation, policy underwriting validation, and multi-channel fulfillment.</p><span class="card-link">Explore module</span></a></div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0">
-  <div class="container">
-    <span class="eyebrow">Industries</span>
-    <h2 class="section-title reveal">Deployed where the stakes are operational.</h2>
-    <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:2.4rem"><a class="industry-card glass reveal" href="industries/fintech-insurance.html"><span class="tag">Financial Services</span><h3>Fintech, Banking & Insurance</h3><p>Neo-banking engines, AI collections, sub-second fraud scoring and insurance distribution workflows.</p></a><a class="industry-card glass reveal" href="industries/automotive.html"><span class="tag">Automotive &amp; OEM</span><h3>Automotive & OEM</h3><p>Upstream asset analytics, multilingual HSE voice reporting and fuel intake logistics.</p></a><a class="industry-card glass reveal" href="industries/fmcg-distribution.html"><span class="tag">FMCG &amp; Distribution</span><h3>FMCG, Retail & Distribution</h3><p>Non-disruptive AI layers bridging mainframes with dynamic demand analytics.</p></a><a class="industry-card glass reveal" href="industries/travel-retail-ai.html"><span class="tag">Travel &amp; Retail</span><h3>Travel & Hospitality Retail</h3><p>Five managed digital workers across inventory, routing and invoicing.</p></a></div>
-  </div>
-</section>
-
-<section class="section-tight">
-  <div class="container center" style="margin-bottom:1.2rem">
-    <p style="font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#6B7684">Native integrations across your existing stack</p>
-  </div>
-  <div class="marquee-wrap"><div class="marquee-track"><span class="mq-chip">SAP</span><span class="mq-chip">Salesforce</span><span class="mq-chip">Oracle</span><span class="mq-chip">Azure</span><span class="mq-chip">Snowflake</span><span class="mq-chip">AWS</span><span class="mq-chip">Core Banking</span><span class="mq-chip">PayNet RPP</span><span class="mq-chip">Microsoft Dynamics 365</span><span class="mq-chip">Databricks</span></div></div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <span class="eyebrow">FAQ</span>
-    <h2 class="section-title reveal">Questions enterprise buyers always ask.</h2>
-    <div class="acc-set" style="margin-top:2.2rem"><details class="acc"><summary>How does RisingPoint&rsquo;s Enterprise Agent Builder differ from standard LLM wrappers?</summary><div class="acc-body">Standard wrappers simply forward prompts to public APIs. RisingPoint&rsquo;s Enterprise Agent Builder provides a full production studio with visual drag-and-drop workflow canvases, Python/TypeScript code nodes, role-based guardrails, dynamic memory state management, and 45 pre-built Model Context Protocol (MCP) tool bindings. It enables agents to execute complex, multi-step actions inside enterprise software (SAP, Salesforce, Oracle, Core Banking) with total deterministic control.</div></details><details class="acc"><summary>Why is RisingPoint replacing traditional BI tools like Power BI with Conversational Agentic AI?</summary><div class="acc-body">Traditional BI tools require static dashboard maintenance, rigid data models, and manual report building. RisingPoint&rsquo;s Conversational Agentic AI allows executives, operational staff, and clients to query backend data systems using plain natural language. Agents dynamically write schema-validated SQL queries, perform calculations, synthesize trend insights, and present visual summaries instantly &mdash; turning passive reports into active execution workflows.</div></details><details class="acc"><summary>How does RisingPoint enforce AI Governance and regulatory compliance?</summary><div class="acc-body">RisingPoint integrates an Enterprise AI Governance Engine directly into its core proxy layer. It continuously monitors model performance for drift, output toxicity, and hallucination rates. It automatically redacts PII and sensitive internal data within sub-5ms latency before prompts reach any LLM. Every decision, tool execution, and prompt log is cryptographically recorded in immutable audit stores for regulatory inspection across GDPR, PDPA, PCI DSS, and local banking guidelines.</div></details></div>
-  </div>
-</section>
-
-<section class="section-tight">
-  <div class="container">
-    <div class="glass cta-band reveal">
-      <h2>Put AI into production in 30 days.</h2>
-      <p>Talk directly with the architects who will engineer your deployment. Defined ROI benchmarks. 99.9% uptime SLA. Live in 30 days.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary btn-lg" href="mailto:sales-solution@risingpoint.io?subject=Schedule%20AI%20Audit">Request an Enterprise AI Audit</a>
-        <a class="btn btn-ghost btn-lg" href="case-studies.html">View Case Studies &amp; ROI</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="foot-telemetry"><span class="tele-chip">&lt; 2.0s Voice Latency</span><span class="tele-chip">&lt; 5ms Security Proxy</span><span class="tele-chip">98.2% Resolution Accuracy</span><span class="tele-chip">99.9% Uptime SLA</span><span class="tele-chip">AES-256 / TLS 1.3</span></div>
-    <div class="foot-clients">
-      <p class="foot-heading">Trusted by global enterprise &amp; commercial leaders</p>
-      <div class="foot-client-row"><img class="client-logo" src="assets/img/clients/liberty.png" alt="Liberty Insurance" loading="lazy"><img class="client-logo" src="assets/img/clients/xtralife.png" alt="xtralife" loading="lazy"><span class="client-chip">COACH</span><img class="client-logo" src="assets/img/clients/pmc.png" alt="PMC" loading="lazy"><img class="client-logo" src="assets/img/clients/kurnia.png" alt="Kurnia Insurans" loading="lazy"><img class="client-logo" src="assets/img/clients/boost.png" alt="Boost" loading="lazy"><img class="client-logo" src="assets/img/clients/edgepoint.png" alt="Edgepoint Infrastructure" loading="lazy"><img class="client-logo" src="assets/img/clients/axiata.png" alt="Axiata" loading="lazy"><img class="client-logo" src="assets/img/clients/valiram.png" alt="Valiram Group" loading="lazy"><img class="client-logo" src="assets/img/clients/crest.png" alt="Australia Business Council / MABC" loading="lazy"></div>
-    </div>
-    <div class="footer-grid">
-      <div class="foot-brand">
-        <img src="assets/img/logo-mark.svg" alt="" width="38" height="38">
-        <div class="wordmark">Rising<em>Point</em></div>
-        <p>RisingPoint.io — AI-Native Enterprise Infrastructure, Agent Builders, Fintech Systems, Insurance, Healthcare, Retail &amp; Autonomous Intelligence.</p>
-        <p class="foot-footprint">European Union (EU) &nbsp;|&nbsp; GCC &amp; Middle East &nbsp;|&nbsp; Asia-Pacific (APAC)</p>
-        <div class="cloud-chips">
-          <span>AWS</span><span>Azure</span><span>GCP</span><span>Sovereign Private Cloud</span><span>Air-Gapped</span>
-        </div>
-      </div>
-      <div>
-        <p class="foot-heading">Capabilities &amp; Products</p>
-        <ul class="foot-links">
-          <li><a href="capabilities/intelligent-automation.html">Enterprise Agent Builder</a></li><li><a href="capabilities/bi-analytics.html">Conversational Agentic AI</a></li><li><a href="capabilities/supply-chain-ai.html">Supply Chain & Procurement AI</a></li><li><a href="capabilities/ai-governance.html">AI Governance Engine</a></li>
-          <li><a href="capabilities/intelligent-automation.html">45-Action MCP Server</a></li>
-          <li><a href="industries/fintech-insurance.html">Fintech &amp; Banking Systems</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="foot-heading">Fintech &amp; Banking</p>
-        <ul class="foot-links"><li><a href="industries/fintech-insurance.html">Neo-Banking Platform</a></li><li><a href="industries/fintech-insurance.html">AI Debt Collections Engine</a></li><li><a href="industries/fintech-insurance.html">Real-Time Fraud &amp; Risk AI</a></li><li><a href="industries/fintech-insurance.html">DuitNow QR / ISO 8583 Gateway</a></li><li><a href="industries/fintech-insurance.html">Dynamic KYC / KYB</a></li><li><a href="industries/fintech-insurance.html">Unified CDP</a></li></ul>
-      </div>
-      <div>
-        <p class="foot-heading">Security &amp; Governance</p>
-        <ul class="foot-links"><li><a href="security.html">Zero-Trust Security Proxy</a></li><li><a href="security.html">Sovereign Cloud</a></li><li><a href="security.html">Air-Gapped Topology</a></li><li><a href="capabilities/ai-governance.html">Model Drift Controls</a></li><li><a href="capabilities/ai-governance.html">PII Redaction</a></li><li><a href="security.html">GDPR / PDPA / PCI DSS Alignment</a></li></ul>
-      </div>
-      <div>
-        <p class="foot-heading">Company &amp; Knowledge</p>
-        <ul class="foot-links"><li><a href="team.html">Leadership Team</a></li><li><a href="careers.html">30-Day Deployment Model</a></li><li><a href="case-studies.html">Client Case Studies</a></li><li><a href="knowledge-hub.html">Knowledge Hub &amp; Documentation</a></li><li><a href="faq.html">Enterprise FAQs</a></li><li><a href="privacy.html">Privacy &amp; Cookie Policy</a></li><li><a href="mailto:sales-solution@risingpoint.io">sales-solution@risingpoint.io</a></li></ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <p>© 2026 RisingPoint.io. All rights reserved. &nbsp;·&nbsp; <a href="privacy.html">Privacy &amp; Cookie Policy</a> &nbsp;·&nbsp; <a href="#" data-cookie-settings>Cookie Preferences</a></p>
-      <div class="badge-row">
-        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>GDPR &amp; PDPA Aligned</span>
-        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>PCI DSS &amp; SOC2 Controls</span>
-        <span class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>AES-256 / TLS 1.3</span>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent" aria-live="polite">
-  <p>We use essential cookies to run this site securely. With your consent, we&rsquo;d also like to use optional analytics cookies to understand how the site is used. See our <a href="privacy.html">Privacy &amp; Cookie Policy</a> for details, including how EU/EEA visitors&rsquo; rights under GDPR are handled.</p>
-  <div class="cookie-actions">
-    <button type="button" class="btn btn-ghost btn-sm" id="cookie-reject">Essential Only</button>
-    <button type="button" class="btn btn-primary btn-sm" id="cookie-accept">Accept All</button>
-  </div>
-</div>
-<script>
-(function(){
-  var KEY = "rp_cookie_consent";
-  var banner = document.getElementById("cookie-banner");
-  if(!banner) return;
-  function show(){ banner.classList.add("is-visible"); }
-  function hide(){ banner.classList.remove("is-visible"); }
-  function stored(){ try { return localStorage.getItem(KEY); } catch(e) { return null; } }
-  function save(v){ try { localStorage.setItem(KEY, v); } catch(e) {} }
-  if(!stored()) show();
-  document.getElementById("cookie-accept").addEventListener("click", function(){ save("all"); hide(); });
-  document.getElementById("cookie-reject").addEventListener("click", function(){ save("essential"); hide(); });
-  document.querySelectorAll('[data-cookie-settings]').forEach(function(el){
-    el.addEventListener("click", function(ev){ ev.preventDefault(); show(); });
-  });
-})();
-</script>
-
-<script src="assets/js/main.js" defer></script>
-</body>
-</html>
+<script src="/main.js"></script><script src="/dash.js"></script><script src="/tara.js"></script>
+</body></html>

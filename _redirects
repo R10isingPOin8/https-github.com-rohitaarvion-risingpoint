@@ -1,0 +1,5 @@
+# Old-site paths -> new pages (extend after crawling the live site)
+/our-solutions            /platform                          301
+/capabilities/ai-governance /products/governance-engine      301
+/team                     /company/team                      301
+/securityour              /security                          301
