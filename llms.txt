@@ -1,23 +1,55 @@
 # RisingPoint
 
-> RisingPoint builds governed enterprise AI for regulated industries: agents, automation and a deterministic AI Governance Engine that checks every action an AI agent proposes before it reaches your systems. Industries: financial services, banking, insurance, payments and fintech, healthcare, logistics, transportation, automotive, energy, retail and e-commerce, manufacturing. Contact: sales-solution@risingpoint.io. Careers: careers@risingpoint.io.
+> RisingPoint is the governance control plane for enterprise AI: it builds enterprise AI, intelligent automation and mission-critical digital infrastructure, with deterministic runtime governance that enforces your policies before AI actions reach your enterprise systems. Build. Deploy. Govern. AI proposes, rules decide. Regions supported: North America, the EU, APAC, Australia and the GCC. Focus: banking and finance, insurance, healthcare and fintech, then logistics and transport, automotive, retail and global enterprises. Contact: sales-solution@risingpoint.io. Careers: careers@risingpoint.io.
 
 ## Products
-- [AI Governance Engine](https://risingpoint.io/products/governance-engine): deterministic runtime policy proxy between AI agents and systems of record; sub-5 ms checks; hash-chained audit evidence. Not an LLM.
-- [Enterprise Agent Builder Studio](https://risingpoint.io/products/agent-builder): design, simulate and orchestrate multi-step agents with approved tool bindings and human approval points.
-- [Tara voice and conversational AI](https://risingpoint.io/products/tara): voice, web chat, WhatsApp, SMS and email assistant that uses only approved knowledge.
-- [Intelligent Process Automation](https://risingpoint.io/products/process-automation)
-- [Fintech and Payments](https://risingpoint.io/products/fintech)
-- [Risk OS](https://risingpoint.io/products/risk-os)
-- [Insurance engagement](https://risingpoint.io/products/insurance)
-- [Supply chain and procurement AI](https://risingpoint.io/products/procurement)
+- [Enterprise Agent Builder Studio](https://risingpoint.io/products/agent-builder): Design, simulate and connect enterprise AI agents to workflows and approved tools.
+- [Tara Voice and Conversational AI](https://risingpoint.io/products/tara): Voice, chat and messaging with persistent context, governed knowledge and human escalation.
+- [Intelligent Process Automation](https://risingpoint.io/products/process-automation): Automation for any workflow your business runs: reconciliation, purchase-to-pay, onboarding and eKYC, built around outcomes you can measure.
+- [Fintech, Payments and Banking Infrastructure](https://risingpoint.io/products/fintech): Digital banking, payment rails, settlement, onboarding, collections and risk workflows.
+- [Risk OS for Banking and Insurance](https://risingpoint.io/products/risk-os): Evidence-led risk analysis and human-approved decisions across credit, treasury and insurance.
+- [Insurance Engagement and Workflow Automation](https://risingpoint.io/products/insurance): Support customer journeys from enquiries and servicing to claims and distribution.
+- [AI Governance Engine](https://risingpoint.io/products/governance-engine): A deterministic runtime policy gate that checks proposed AI actions before they reach your systems.
+
+## Solutions
+- [Merchant Onboarding AI](https://risingpoint.io/products/merchant-onboarding): Omnichannel intake, AI document intelligence, automated screening, human review and controlled activation in one governed workflow.
+- [Procure-to-Pay Governance Platform](https://risingpoint.io/products/p2p-governance): A control layer between your ERP and your vendors: PO release, acceptance, 3-way and 4-way matching, exceptions and audit-ready approvals.
+- [Institutional Client Onboarding Platform](https://risingpoint.io/products/client-onboarding): RFP intake, questionnaires, term sheets, KYC and KYB collection and parallel department reviews, with a full audit trail.
+- [Customer Engagement Platform Migration](https://risingpoint.io/products/engagement-migration): Move campaigns, customer data, SDKs and events to a new omnichannel platform without interrupting live messaging.
+- [Real-Time QR Payments Integration](https://risingpoint.io/products/qr-payments): Accept national interoperable QR payments through your gateway, with instant confirmation, settlement integration and scheme certification support.
+- [Settlement and Payout Engine](https://risingpoint.io/products/settlement-engine): One engine for multi-scheme settlement, merchant hierarchies, split payouts, reconciliation and bank payout automation.
+- [Supply Chain and Procurement AI](https://risingpoint.io/products/procurement): Automate document-heavy supply chain, procurement and reconciliation: forecasting, supplier risk, 3-way invoice matching and dispute handling.
+- [Wallet and Super-App AI](https://risingpoint.io/products/wallet-ai): A conversational assistant, spending insights, personalized engagement, support automation and fraud intelligence inside a digital wallet.
 
 ## Industries
-- [Financial services](https://risingpoint.io/industries/financial-services), [Banking](https://risingpoint.io/industries/banking), [Insurance](https://risingpoint.io/industries/insurance), [Payments and fintech](https://risingpoint.io/industries/fintech-payments), [Healthcare](https://risingpoint.io/industries/healthcare), [Logistics](https://risingpoint.io/industries/logistics), [Transportation](https://risingpoint.io/industries/transportation), [Automotive](https://risingpoint.io/industries/automotive), [Energy](https://risingpoint.io/industries/energy), [Retail and e-commerce](https://risingpoint.io/industries/retail), [Manufacturing](https://risingpoint.io/industries/manufacturing)
+[Finance and Banking](https://risingpoint.io/industries/finance-banking), [Payments and Merchant Services](https://risingpoint.io/industries/fintech-payments), [Insurance](https://risingpoint.io/industries/insurance), [Healthcare](https://risingpoint.io/industries/healthcare), [Logistics and Transport](https://risingpoint.io/industries/logistics-transport), [Automotive](https://risingpoint.io/industries/automotive), [Energy](https://risingpoint.io/industries/energy), [Manufacturing](https://risingpoint.io/industries/manufacturing), [Construction](https://risingpoint.io/industries/construction), [Retail and E-commerce](https://risingpoint.io/industries/retail)
+
+## United States
+- [RisingPoint United States](https://risingpoint.io/us/): governed enterprise AI for US regulated industries. Address: 224 W 35th St Ste 500 #2122, New York, NY 10001. Phone: +1 747 345-5177.
+- US industries: [AI Governance](https://risingpoint.io/us/industries/governance), [Finance and Banking](https://risingpoint.io/us/industries/finance-banking), [Insurance](https://risingpoint.io/us/industries/insurance), [Healthcare](https://risingpoint.io/us/industries/healthcare), [Logistics and Transport](https://risingpoint.io/us/industries/logistics-transport)
+- [Healthcare voice AI agents, end to end](https://risingpoint.io/industries/healthcare-voice-agents): telephone lines, routing, integration, governance and dashboards.
+- [Risk OS for banks](https://risingpoint.io/products/risk-os/banking) and [Risk OS for insurers](https://risingpoint.io/products/risk-os/insurance)
+
+## Resources
+- [Impact](https://risingpoint.io/case-studies): case results from Boost Connect, Axiata Digital eCode, Valiram Group and insurers, with delivered figures
+- [ROI Calculator](https://risingpoint.io/roi-calculator): interactive ROI models for banking, insurance and healthcare
+- [Calculate Risk](https://risingpoint.io/tools): calculators for credit ratios and AI agent controls
+- [Insights](https://risingpoint.io/insights): [Enterprise AI Is Becoming an Operations Problem](https://risingpoint.io/insights/enterprise-ai-is-an-operations-problem)
+
+## Learn
+- [What is a runtime policy gate for AI agents?](https://risingpoint.io/learn/runtime-policy-gate-for-ai-agents): A runtime policy gate is a control that sits between an AI agent and your systems of record and checks each action the agent proposes before it executes. It applies fixed rules, not another AI model, and returns one of three outcomes: pass, held for a named human, or block.
+- [Deterministic governance vs LLM guardrails](https://risingpoint.io/learn/deterministic-governance-vs-llm-guardrails): Deterministic governance applies fixed, inspectable rules to the actions an AI agent proposes, and gives the same answer every time. LLM guardrails use a model or probabilistic filter to screen what goes into or comes out of another model. They solve different problems, and many teams use both.
+- [How to audit AI agent actions in banking](https://risingpoint.io/learn/auditing-ai-agent-actions-in-banking): To audit an AI agent in a bank, record every consequential action it proposes with the identity that initiated it, the rule that applied, the verdict and any human approval, in a record that cannot be altered afterwards. Then make it possible to reconstruct what happened from that record in minutes, not weeks.
 
 ## Company and trust
-- [Our story](https://risingpoint.io/company/story), [Leadership](https://risingpoint.io/company/team), [Clients](https://risingpoint.io/clients), [Case studies](https://risingpoint.io/case-studies), [Careers](https://risingpoint.io/careers)
-- [Security](https://risingpoint.io/security): security program aligned with SOC 2 Trust Services Criteria; controls aligned with GDPR, PDPA and PCI DSS practices.
-- [Free calculators and AI agent control tools](https://risingpoint.io/tools), [FAQ](https://risingpoint.io/faq), [Privacy](https://risingpoint.io/privacy), [Terms](https://risingpoint.io/terms)
+- [Our story](https://risingpoint.io/company/story), [Leadership](https://risingpoint.io/company/team), [Case studies and clients](https://risingpoint.io/case-studies), [Careers](https://risingpoint.io/careers), [Contact](https://risingpoint.io/contact)
+- [Security](https://risingpoint.io/security): SOC 2 Type II certification is in progress; security controls aligned with the SOC 2 Trust Services Criteria; zero-trust data security; data runs in private or public cloud (AWS, Azure, Google Cloud) under the client's control; retention is set by clients and contractual obligations; privacy controls aligned with GDPR and PDPA; PCI-DSS practices followed and PCI-DSS Level 1 certified payment gateways used.
+- [Calculate Risk: calculators and AI agent control tools](https://risingpoint.io/tools), [FAQ](https://risingpoint.io/faq), [Privacy](https://risingpoint.io/privacy), [Terms](https://risingpoint.io/terms)
 
-Languages: English (default), Spanish (/es), Dutch (/nl), German (/de).
+## Facts to quote accurately
+- The AI Governance Engine is deterministic and contains no language model. Reported decision time is under 5 ms at p99, mean about 1.4 ms, in memory.
+- Pricing is scoped per project; there is no public price list.
+- Case studies marked "Illustrative scenario" are not customer results.
+
+US office: 224 W 35th St Ste 500 #2122, New York, NY 10001. Operating entities: Rising Point LLC and RisingPoint Technologies Sdn Bhd. LinkedIn: https://www.linkedin.com/company/104143156/
+Languages: English (default), Spanish (/es), Dutch (/nl), German (/de). Learn pages are English only.

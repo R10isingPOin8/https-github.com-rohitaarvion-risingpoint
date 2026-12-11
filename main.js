@@ -36,8 +36,24 @@
     if(btn)btn.disabled=true;
     var body=new URLSearchParams();d.forEach(function(v,k){body.append(k,v)});
     if(!window.fetch||location.protocol==='file:'){fallback();return}
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()}).then(function(r){r.ok?done():fallback()}).catch(fallback);
+    // Always open the visitor's email app with the details filled in (so nothing is missed); also keep a copy in Netlify Forms as a backup record.
+    try{fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()}).catch(function(){})}catch(x){}
+    fallback();
   });}
 })();
 ;(function(){document.querySelectorAll('.tx table').forEach(function(t){var h=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent.trim()});
   t.querySelectorAll('tbody tr').forEach(function(r){[].forEach.call(r.children,function(c,i){if(i>0&&h[i])c.setAttribute('data-l',h[i])})})})})();
+/* ROI estimators (illustrative; no data stored) */
+(function(){
+var F={
+ bank:function(v){var red=(v.cur-v.ai)/v.cur*100,h=v.apps*12*(v.cur-v.ai)/60,g=h*v.rate,n=g-v.cost;return{red:red,hours:h,gross:g,net:n,roi:n/v.cost*100}},
+ ins:function(v){var pm=v.leads*(v.proj-v.cur)/100,py=pm*12,p=py*v.prem;return{pm:pm,py:py,'prem$':p,'cm$':p*v.cm/100}},
+ hc:function(v){var a=v.calls*v.un/100*v.bk/100,m=a*v.val;return{apm:a,mv:m,av:m*12}}};
+function fmt(x,u){if(!isFinite(x))return'-';var t=u==='%'?(Math.round(x*10)/10).toLocaleString('en-US'):Math.round(x).toLocaleString('en-US');return u==='$'?'$'+t:(u==='%'?t+'%':t)}
+document.querySelectorAll('[data-roi]').forEach(function(root){
+  var k=root.dataset.roi,ins=root.querySelectorAll('[data-roi-in]'),outs=root.querySelectorAll('[data-roi-out]');
+  function run(){var v={};ins.forEach(function(i){v[i.dataset.roiIn]=parseFloat(i.value)||0});var r=F[k](v);outs.forEach(function(o){o.textContent=fmt(r[o.dataset.roiOut],o.dataset.u)})}
+  ins.forEach(function(i){i.addEventListener('input',run)});run();
+});
+})();
+(function(){try{var q=new URLSearchParams(location.search);if(q.get('topic')==='demo'){var f=document.getElementById('enq');if(f){var t=f.querySelector('textarea');if(t&&!t.value)t.value='I would like to book a demo. ';var h=document.querySelector('h1');}}}catch(e){}})();

@@ -149,7 +149,19 @@ function builder(root){
   render();
 }
 
-var M={gov:gov,onboard:onboard,risk:risk,flow:flow,builder:builder};
+
+/* ---------- Voice operations console ---------- */
+function voice(root){
+  var K=[['Calls answered','1,284','98.2% answer rate'],['Missed calls recovered','96','followed up in minutes'],['Appointments booked','312','after calls and texts'],['Handed to staff','141','with a summary']];
+  var Q=[['9:02','New patient: implant consultation','Booked','p'],['9:05','Billing question: estimate','Callback task','h'],['9:11','Reschedule hygiene visit','Rescheduled','p'],['9:14','Patient reports severe pain','Urgent guidance, staff paged','h'],['9:20','Asks for a diagnosis','Declined, routed to clinician','b'],['9:26','Opt-out request','Opted out, outreach stopped','b']];
+  var R=[['Front desk',42],['Treatment coordinator',23],['Billing',18],['Clinical line',9],['Voicemail overflow',8]];
+  var C=['#3B82F6','#6AA6B5','#1FA67A','#8B6CF0','#E0A21B'];
+  root.innerHTML=frame('Voice operations console',
+   '<div class="stg">'+K.map(function(k,i){return '<div class="sg" style="--c:'+C[i]+'"><small>'+(i+1)+'</small><b>'+k[1]+' '+k[0].toLowerCase()+'</b><i>'+k[2]+'</i></div>'}).join('')+'</div>'+
+   '<div class="g2"><div class="pn"><h4>Live call log</h4>'+Q.map(function(q){return '<div class="tr"><b>'+q[0]+'</b><span style="text-align:left">'+q[1]+'</span><span class="pill '+q[3]+'">'+q[2]+'</span></div>'}).join('')+'</div>'+
+   '<div class="pn"><h4>Where calls were routed <small>illustration</small></h4>'+R.map(function(r,i){return '<div class="br"><span>'+r[0]+'</span><i><u style="width:'+r[1]*2+'%;background:'+C[i%5]+'"></u></i><b>'+r[1]+'%</b></div>'}).join('')+'</div></div>');
+}
+var M={gov:gov,onboard:onboard,risk:risk,flow:flow,builder:builder,voice:voice};
 document.querySelectorAll('[data-dash]').forEach(function(r){var f=M[r.dataset.dash];if(f)f(r)});
 document.querySelectorAll('[data-tabs]').forEach(function(t){
   var bs=t.querySelectorAll('[role=tab]'),ps=t.querySelectorAll('[role=tabpanel]');
